@@ -1,0 +1,60 @@
+country,series,year,from_twh,to_twh,change_pct
+Benin,Total,2014,0.13,0.34,161.5
+Benin,Total,2019,0.19,0.54,184.2
+Benin,Total,2020,0.54,0.99,83.3
+Benin,Gas,2016,0.11,0.01,-90.9
+Benin,Gas,2018,0.14,0.06,-57.1
+Benin,Gas,2020,0.32,0.75,134.4
+Benin,Oil,2019,0.13,0.21,61.5
+Burkina Faso,Total,2018,1.12,1.87,67.0
+Burkina Faso,Oil,2018,0.96,1.6,66.7
+Cote d'Ivoire,Oil,2013,0.43,0.2,-53.5
+Cote d'Ivoire,Oil,2014,0.2,0.51,155.0
+Cote d'Ivoire,Oil,2016,0.46,0.07,-84.8
+Cote d'Ivoire,Bioenergy,2016,0.1,0.17,70.0
+Ghana,Gas,2011,1.3,2.89,122.3
+Ghana,Gas,2014,1.48,2.79,88.5
+Ghana,Gas,2015,2.79,4.86,74.2
+Ghana,Gas,2020,7.19,11.59,61.2
+Ghana,Oil,2001,0.62,1.26,103.2
+Ghana,Oil,2002,1.26,2.27,80.2
+Ghana,Oil,2004,2.02,0.76,-62.4
+Ghana,Oil,2005,0.76,1.16,52.6
+Ghana,Oil,2006,1.16,2.82,143.1
+Ghana,Oil,2011,1.87,0.91,-51.3
+Ghana,Oil,2012,0.91,2.1,130.8
+Ghana,Oil,2013,2.1,3.34,59.0
+Ghana,Oil,2015,1.97,0.97,-50.8
+Ghana,Oil,2016,0.97,3.61,272.2
+Ghana,Oil,2020,2.79,0.77,-72.4
+Ghana,Hydro,2008,3.69,6.13,66.1
+Guinea,Total,2015,0.71,1.14,60.6
+Guinea,Oil,2012,0.14,0.24,71.4
+Guinea,Oil,2014,0.17,0.29,70.6
+Guinea,Oil,2016,0.24,0.51,112.5
+Guinea,Hydro,2015,0.42,0.88,109.5
+Guinea,Hydro,2021,1.49,2.64,77.2
+Liberia,Total,2023,0.39,0.61,56.4
+Liberia,Hydro,2023,0.13,0.35,169.2
+Mali,Total,2010,1.56,2.36,51.3
+Mali,Oil,2023,2.48,4.82,94.4
+Mali,Hydro,2005,0.25,0.45,80.0
+Mali,Hydro,2010,0.67,1.1,64.2
+Niger,Oil,2015,0.19,0.31,63.2
+Niger,Oil,2016,0.31,0.47,51.6
+Senegal,Coal,2016,0.2,0.39,95.0
+Senegal,Coal,2018,0.31,0.49,58.1
+Senegal,Coal,2019,0.49,0.76,55.1
+Senegal,Coal,2020,0.76,0.15,-80.3
+Senegal,Coal,2021,0.15,0.4,166.7
+Senegal,Coal,2023,0.47,0.09,-80.9
+Senegal,Hydro,2003,0.19,0.33,73.7
+Senegal,Wind,2021,0.22,0.4,81.8
+Togo,Total,2012,0.21,0.32,52.4
+Togo,Total,2016,0.44,0.94,113.6
+Togo,Gas,2016,0.18,0.03,-83.3
+Togo,Gas,2018,0.13,0.21,61.5
+Togo,Gas,2019,0.21,0.46,119.0
+Togo,Oil,2016,0.2,0.71,255.0
+Togo,Oil,2018,0.47,0.18,-61.7
+Togo,Oil,2019,0.18,0.02,-88.9

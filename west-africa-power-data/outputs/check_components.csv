@@ -1,0 +1,377 @@
+country,year,electricity_generation,sum_of_sources,gap_twh,flag
+Benin,2000,0.08,0.08,0.0,False
+Benin,2001,0.06,0.06,0.0,False
+Benin,2002,0.06,0.06,0.0,False
+Benin,2003,0.08,0.08,0.0,False
+Benin,2004,0.08,0.08,0.0,False
+Benin,2005,0.11,0.11,0.0,False
+Benin,2006,0.15,0.15,0.0,False
+Benin,2007,0.22,0.22,0.0,False
+Benin,2008,0.23,0.23,0.0,False
+Benin,2009,0.13,0.13,0.0,False
+Benin,2010,0.11,0.11,0.0,False
+Benin,2011,0.1,0.1,0.0,False
+Benin,2012,0.05,0.05,0.0,False
+Benin,2013,0.13,0.13,0.0,False
+Benin,2014,0.34,0.33999999999999997,0.0,False
+Benin,2015,0.32,0.32,0.0,False
+Benin,2016,0.27,0.27,0.0,False
+Benin,2017,0.32,0.32,0.0,False
+Benin,2018,0.19,0.19,0.0,False
+Benin,2019,0.54,0.54,0.0,False
+Benin,2020,0.99,0.99,0.0,False
+Benin,2021,1.13,1.1300000000000001,-0.0,False
+Benin,2022,0.99,0.99,0.0,False
+Benin,2023,1.0,1.0,0.0,False
+Benin,2024,1.01,1.01,0.0,False
+Burkina Faso,2000,0.39,0.39,0.0,False
+Burkina Faso,2001,0.36,0.36,0.0,False
+Burkina Faso,2002,0.36,0.36,0.0,False
+Burkina Faso,2003,0.45,0.44999999999999996,0.0,False
+Burkina Faso,2004,0.47,0.47,0.0,False
+Burkina Faso,2005,0.52,0.52,0.0,False
+Burkina Faso,2006,0.55,0.5499999999999999,0.0,False
+Burkina Faso,2007,0.61,0.61,0.0,False
+Burkina Faso,2008,0.61,0.61,0.0,False
+Burkina Faso,2009,0.7,0.7,0.0,False
+Burkina Faso,2010,0.58,0.5800000000000001,-0.0,False
+Burkina Faso,2011,0.54,0.54,0.0,False
+Burkina Faso,2012,0.64,0.64,0.0,False
+Burkina Faso,2013,0.75,0.75,0.0,False
+Burkina Faso,2014,0.88,0.88,0.0,False
+Burkina Faso,2015,1.01,1.01,0.0,False
+Burkina Faso,2016,0.99,0.99,0.0,False
+Burkina Faso,2017,1.12,1.1199999999999999,0.0,False
+Burkina Faso,2018,1.87,1.87,0.0,False
+Burkina Faso,2019,1.6,1.6000000000000003,-0.0,False
+Burkina Faso,2020,1.59,1.5900000000000003,-0.0,False
+Burkina Faso,2021,1.71,1.71,0.0,False
+Burkina Faso,2022,1.69,1.6900000000000002,-0.0,False
+Burkina Faso,2023,1.69,1.6900000000000002,-0.0,False
+Burkina Faso,2024,1.69,1.6900000000000002,-0.0,False
+Cape Verde,2000,0.15,0.15000000000000002,-0.0,False
+Cape Verde,2001,0.17,0.17,0.0,False
+Cape Verde,2002,0.19,0.19,0.0,False
+Cape Verde,2003,0.19,0.19,0.0,False
+Cape Verde,2004,0.22,0.22,0.0,False
+Cape Verde,2005,0.24,0.24000000000000002,-0.0,False
+Cape Verde,2006,0.25,0.25,0.0,False
+Cape Verde,2007,0.27,0.27,0.0,False
+Cape Verde,2008,0.29,0.29000000000000004,-0.0,False
+Cape Verde,2009,0.31,0.31,0.0,False
+Cape Verde,2010,0.34,0.34,0.0,False
+Cape Verde,2011,0.37,0.37000000000000005,-0.0,False
+Cape Verde,2012,0.38,0.38,0.0,False
+Cape Verde,2013,0.41,0.41000000000000003,-0.0,False
+Cape Verde,2014,0.43,0.43000000000000005,-0.0,False
+Cape Verde,2015,0.43,0.43000000000000005,-0.0,False
+Cape Verde,2016,0.45,0.45,0.0,False
+Cape Verde,2017,0.43,0.43,0.0,False
+Cape Verde,2018,0.43,0.43000000000000005,-0.0,False
+Cape Verde,2019,0.44,0.44,0.0,False
+Cape Verde,2020,0.42,0.42,0.0,False
+Cape Verde,2021,0.43,0.43,0.0,False
+Cape Verde,2022,0.5,0.5,0.0,False
+Cape Verde,2023,0.5,0.5,0.0,False
+Cape Verde,2024,0.52,0.52,0.0,False
+Cote d'Ivoire,2000,4.8,4.8,0.0,False
+Cote d'Ivoire,2001,4.88,4.88,0.0,False
+Cote d'Ivoire,2002,5.29,5.289999999999999,0.0,False
+Cote d'Ivoire,2003,5.08,5.08,0.0,False
+Cote d'Ivoire,2004,5.5,5.5,0.0,False
+Cote d'Ivoire,2005,5.67,5.67,0.0,False
+Cote d'Ivoire,2006,5.64,5.639999999999999,0.0,False
+Cote d'Ivoire,2007,5.62,5.62,0.0,False
+Cote d'Ivoire,2008,5.79,5.79,0.0,False
+Cote d'Ivoire,2009,5.85,5.85,0.0,False
+Cote d'Ivoire,2010,5.95,5.950000000000001,-0.0,False
+Cote d'Ivoire,2011,6.08,6.08,0.0,False
+Cote d'Ivoire,2012,7.0,7.0,0.0,False
+Cote d'Ivoire,2013,7.63,7.63,0.0,False
+Cote d'Ivoire,2014,8.27,8.27,0.0,False
+Cote d'Ivoire,2015,8.7,8.7,0.0,False
+Cote d'Ivoire,2016,10.23,10.23,0.0,False
+Cote d'Ivoire,2017,10.12,10.12,0.0,False
+Cote d'Ivoire,2018,10.04,10.040000000000001,-0.0,False
+Cote d'Ivoire,2019,10.66,10.66,0.0,False
+Cote d'Ivoire,2020,11.26,11.26,0.0,False
+Cote d'Ivoire,2021,11.35,11.349999999999998,0.0,False
+Cote d'Ivoire,2022,12.61,12.61,0.0,False
+Cote d'Ivoire,2023,10.98,10.98,0.0,False
+Cote d'Ivoire,2024,10.79,10.79,0.0,False
+Gambia,2000,0.13,0.13,0.0,False
+Gambia,2001,0.15,0.15,0.0,False
+Gambia,2002,0.15,0.15,0.0,False
+Gambia,2003,0.17,0.17,0.0,False
+Gambia,2004,0.19,0.19,0.0,False
+Gambia,2005,0.2,0.2,0.0,False
+Gambia,2006,0.22,0.22,0.0,False
+Gambia,2007,0.23,0.23,0.0,False
+Gambia,2008,0.24,0.24,0.0,False
+Gambia,2009,0.24,0.24,0.0,False
+Gambia,2010,0.25,0.25,0.0,False
+Gambia,2011,0.25,0.25,0.0,False
+Gambia,2012,0.25,0.25,0.0,False
+Gambia,2013,0.25,0.25,0.0,False
+Gambia,2014,0.25,0.25,0.0,False
+Gambia,2015,0.28,0.28,0.0,False
+Gambia,2016,0.3,0.3,0.0,False
+Gambia,2017,0.31,0.31,0.0,False
+Gambia,2018,0.39,0.39,0.0,False
+Gambia,2019,0.46,0.46,0.0,False
+Gambia,2020,0.48,0.48,0.0,False
+Gambia,2021,0.5,0.5,0.0,False
+Gambia,2022,0.51,0.51,0.0,False
+Gambia,2023,0.51,0.51,0.0,False
+Gambia,2024,0.51,0.51,0.0,False
+Ghana,2000,7.17,7.17,0.0,False
+Ghana,2001,7.81,7.81,0.0,False
+Ghana,2002,7.27,7.27,0.0,False
+Ghana,2003,5.88,5.88,0.0,False
+Ghana,2004,6.0,6.0,0.0,False
+Ghana,2005,6.74,6.74,0.0,False
+Ghana,2006,8.39,8.389999999999999,0.0,False
+Ghana,2007,6.96,6.959999999999999,0.0,False
+Ghana,2008,8.32,8.32,0.0,False
+Ghana,2009,8.94,8.94,0.0,False
+Ghana,2010,10.12,10.12,0.0,False
+Ghana,2011,11.31,11.31,0.0,False
+Ghana,2012,12.15,12.15,0.0,False
+Ghana,2013,12.99,12.99,0.0,False
+Ghana,2014,13.08,13.08,0.0,False
+Ghana,2015,11.64,11.64,0.0,False
+Ghana,2016,13.17,13.169999999999998,0.0,False
+Ghana,2017,13.3,13.299999999999999,0.0,False
+Ghana,2018,14.91,14.909999999999998,0.0,False
+Ghana,2019,17.3,17.3,0.0,False
+Ghana,2020,19.73,19.729999999999997,0.0,False
+Ghana,2021,22.08,22.08,0.0,False
+Ghana,2022,23.22,23.22,0.0,False
+Ghana,2023,24.3,24.3,0.0,False
+Ghana,2024,24.27,24.27,0.0,False
+Guinea,2000,0.81,0.81,0.0,False
+Guinea,2001,0.96,0.96,0.0,False
+Guinea,2002,1.01,1.01,0.0,False
+Guinea,2003,0.86,0.8600000000000001,-0.0,False
+Guinea,2004,0.9,0.9,0.0,False
+Guinea,2005,0.79,0.79,0.0,False
+Guinea,2006,0.73,0.73,0.0,False
+Guinea,2007,0.78,0.78,0.0,False
+Guinea,2008,0.81,0.81,0.0,False
+Guinea,2009,0.8,0.8,0.0,False
+Guinea,2010,0.63,0.63,0.0,False
+Guinea,2011,0.55,0.55,0.0,False
+Guinea,2012,0.73,0.73,0.0,False
+Guinea,2013,0.65,0.65,0.0,False
+Guinea,2014,0.71,0.71,0.0,False
+Guinea,2015,1.14,1.1400000000000001,-0.0,False
+Guinea,2016,1.61,1.61,0.0,False
+Guinea,2017,1.77,1.77,0.0,False
+Guinea,2018,1.94,1.94,0.0,False
+Guinea,2019,2.05,2.0500000000000003,-0.0,False
+Guinea,2020,2.48,2.48,0.0,False
+Guinea,2021,3.64,3.64,0.0,False
+Guinea,2022,4.0,4.0,0.0,False
+Guinea,2023,4.0,4.0,0.0,False
+Guinea,2024,4.03,4.03,0.0,False
+Guinea-Bissau,2000,0.03,0.03,0.0,False
+Guinea-Bissau,2001,0.02,0.02,0.0,False
+Guinea-Bissau,2002,0.02,0.02,0.0,False
+Guinea-Bissau,2003,0.02,0.02,0.0,False
+Guinea-Bissau,2004,0.03,0.03,0.0,False
+Guinea-Bissau,2005,0.03,0.03,0.0,False
+Guinea-Bissau,2006,0.03,0.03,0.0,False
+Guinea-Bissau,2007,0.03,0.03,0.0,False
+Guinea-Bissau,2008,0.03,0.03,0.0,False
+Guinea-Bissau,2009,0.03,0.03,0.0,False
+Guinea-Bissau,2010,0.03,0.03,0.0,False
+Guinea-Bissau,2011,0.03,0.03,0.0,False
+Guinea-Bissau,2012,0.03,0.03,0.0,False
+Guinea-Bissau,2013,0.02,0.02,0.0,False
+Guinea-Bissau,2014,0.03,0.03,0.0,False
+Guinea-Bissau,2015,0.06,0.06,0.0,False
+Guinea-Bissau,2016,0.08,0.08,0.0,False
+Guinea-Bissau,2017,0.08,0.08,0.0,False
+Guinea-Bissau,2018,0.08,0.08,0.0,False
+Guinea-Bissau,2019,0.08,0.08,0.0,False
+Guinea-Bissau,2020,0.08,0.08,0.0,False
+Guinea-Bissau,2021,0.08,0.08,0.0,False
+Guinea-Bissau,2022,0.08,0.08,0.0,False
+Guinea-Bissau,2023,0.08,0.08,0.0,False
+Guinea-Bissau,2024,0.08,0.08,0.0,False
+Liberia,2000,0.2,0.2,0.0,False
+Liberia,2001,0.2,0.2,0.0,False
+Liberia,2002,0.2,0.2,0.0,False
+Liberia,2003,0.2,0.2,0.0,False
+Liberia,2004,0.2,0.2,0.0,False
+Liberia,2005,0.2,0.2,0.0,False
+Liberia,2006,0.2,0.2,0.0,False
+Liberia,2007,0.25,0.25,0.0,False
+Liberia,2008,0.25,0.25,0.0,False
+Liberia,2009,0.25,0.25,0.0,False
+Liberia,2010,0.25,0.25,0.0,False
+Liberia,2011,0.3,0.3,0.0,False
+Liberia,2012,0.3,0.3,0.0,False
+Liberia,2013,0.3,0.3,0.0,False
+Liberia,2014,0.3,0.3,0.0,False
+Liberia,2015,0.31,0.31,0.0,False
+Liberia,2016,0.3,0.3,0.0,False
+Liberia,2017,0.35,0.35,0.0,False
+Liberia,2018,0.41,0.41000000000000003,-0.0,False
+Liberia,2019,0.42,0.42,0.0,False
+Liberia,2020,0.45,0.45,0.0,False
+Liberia,2021,0.38,0.38,0.0,False
+Liberia,2022,0.39,0.39,0.0,False
+Liberia,2023,0.61,0.61,0.0,False
+Liberia,2024,0.57,0.5700000000000001,-0.0,False
+Mali,2000,1.06,1.06,0.0,False
+Mali,2001,1.07,1.07,0.0,False
+Mali,2002,1.11,1.11,0.0,False
+Mali,2003,1.11,1.11,0.0,False
+Mali,2004,1.26,1.26,0.0,False
+Mali,2005,1.49,1.49,0.0,False
+Mali,2006,1.57,1.57,0.0,False
+Mali,2007,1.58,1.58,0.0,False
+Mali,2008,1.81,1.8099999999999998,0.0,False
+Mali,2009,1.56,1.56,0.0,False
+Mali,2010,2.36,2.3599999999999994,0.0,False
+Mali,2011,2.16,2.1599999999999997,0.0,False
+Mali,2012,2.31,2.3099999999999996,0.0,False
+Mali,2013,2.2,2.1999999999999997,0.0,False
+Mali,2014,2.51,2.5099999999999993,0.0,False
+Mali,2015,2.51,2.51,0.0,False
+Mali,2016,3.02,3.0199999999999996,0.0,False
+Mali,2017,3.44,3.44,0.0,False
+Mali,2018,3.61,3.6100000000000003,-0.0,False
+Mali,2019,3.81,3.81,0.0,False
+Mali,2020,3.94,3.94,0.0,False
+Mali,2021,3.94,3.94,0.0,False
+Mali,2022,4.34,4.340000000000001,-0.0,False
+Mali,2023,6.01,6.010000000000001,-0.0,False
+Mali,2024,5.96,5.96,0.0,False
+Niger,2000,0.21,0.21000000000000002,-0.0,False
+Niger,2001,0.18,0.18,0.0,False
+Niger,2002,0.19,0.19,0.0,False
+Niger,2003,0.2,0.2,0.0,False
+Niger,2004,0.2,0.2,0.0,False
+Niger,2005,0.23,0.23,0.0,False
+Niger,2006,0.22,0.22000000000000003,-0.0,False
+Niger,2007,0.22,0.22,0.0,False
+Niger,2008,0.22,0.22000000000000003,-0.0,False
+Niger,2009,0.26,0.26,0.0,False
+Niger,2010,0.29,0.29000000000000004,-0.0,False
+Niger,2011,0.34,0.33999999999999997,0.0,False
+Niger,2012,0.39,0.39,0.0,False
+Niger,2013,0.44,0.44,0.0,False
+Niger,2014,0.45,0.45,0.0,False
+Niger,2015,0.54,0.54,0.0,False
+Niger,2016,0.7,0.7,0.0,False
+Niger,2017,0.56,0.56,0.0,False
+Niger,2018,0.53,0.53,0.0,False
+Niger,2019,0.67,0.67,0.0,False
+Niger,2020,0.67,0.67,0.0,False
+Niger,2021,0.71,0.71,0.0,False
+Niger,2022,0.79,0.79,0.0,False
+Niger,2023,0.97,0.97,0.0,False
+Niger,2024,0.95,0.95,0.0,False
+Nigeria,2000,14.74,14.74,0.0,False
+Nigeria,2001,15.47,15.47,0.0,False
+Nigeria,2002,21.55,21.55,0.0,False
+Nigeria,2003,20.2,20.200000000000003,-0.0,False
+Nigeria,2004,24.29,24.290000000000003,-0.0,False
+Nigeria,2005,23.55,23.55,0.0,False
+Nigeria,2006,23.12,23.12,0.0,False
+Nigeria,2007,22.99,22.990000000000002,-0.0,False
+Nigeria,2008,21.12,21.12,0.0,False
+Nigeria,2009,19.79,19.790000000000003,-0.0,False
+Nigeria,2010,26.13,26.130000000000003,-0.0,False
+Nigeria,2011,27.04,27.04,0.0,False
+Nigeria,2012,28.74,28.740000000000002,-0.0,False
+Nigeria,2013,28.93,28.93,0.0,False
+Nigeria,2014,32.28,32.28000000000001,-0.0,False
+Nigeria,2015,33.17,33.17,0.0,False
+Nigeria,2016,36.54,36.54,0.0,False
+Nigeria,2017,32.24,32.24,0.0,False
+Nigeria,2018,36.71,36.71,0.0,False
+Nigeria,2019,36.46,36.459999999999994,0.0,False
+Nigeria,2020,38.0,38.0,0.0,False
+Nigeria,2021,39.2,39.2,0.0,False
+Nigeria,2022,38.0,38.00000000000001,-0.0,False
+Nigeria,2023,40.92,40.92,0.0,False
+Nigeria,2024,37.56,37.56000000000001,-0.0,False
+Nigeria,2025,41.54,41.540000000000006,-0.0,False
+Senegal,2000,1.49,1.49,0.0,False
+Senegal,2001,1.79,1.79,0.0,False
+Senegal,2002,2.08,2.08,0.0,False
+Senegal,2003,2.33,2.3299999999999996,0.0,False
+Senegal,2004,2.39,2.39,0.0,False
+Senegal,2005,2.65,2.6499999999999995,0.0,False
+Senegal,2006,2.64,2.6399999999999997,0.0,False
+Senegal,2007,2.8,2.8,0.0,False
+Senegal,2008,2.96,2.96,0.0,False
+Senegal,2009,3.05,3.05,0.0,False
+Senegal,2010,3.23,3.23,0.0,False
+Senegal,2011,3.29,3.29,0.0,False
+Senegal,2012,3.62,3.62,0.0,False
+Senegal,2013,3.81,3.81,0.0,False
+Senegal,2014,4.18,4.18,0.0,False
+Senegal,2015,4.44,4.44,0.0,False
+Senegal,2016,4.78,4.779999999999999,0.0,False
+Senegal,2017,4.72,4.72,0.0,False
+Senegal,2018,4.94,4.94,0.0,False
+Senegal,2019,5.82,5.819999999999999,0.0,False
+Senegal,2020,6.06,6.06,0.0,False
+Senegal,2021,6.66,6.659999999999999,0.0,False
+Senegal,2022,7.16,7.16,0.0,False
+Senegal,2023,8.2,8.2,0.0,False
+Senegal,2024,7.63,7.63,0.0,False
+Sierra Leone,2000,0.09,0.09,0.0,False
+Sierra Leone,2001,0.13,0.13,0.0,False
+Sierra Leone,2002,0.16,0.16,0.0,False
+Sierra Leone,2003,0.15,0.15,0.0,False
+Sierra Leone,2004,0.12,0.12000000000000001,-0.0,False
+Sierra Leone,2005,0.08,0.08,0.0,False
+Sierra Leone,2006,0.05,0.05,0.0,False
+Sierra Leone,2007,0.06,0.06,0.0,False
+Sierra Leone,2008,0.06,0.06,0.0,False
+Sierra Leone,2009,0.06,0.06,0.0,False
+Sierra Leone,2010,0.14,0.13999999999999999,0.0,False
+Sierra Leone,2011,0.17,0.16999999999999998,0.0,False
+Sierra Leone,2012,0.18,0.18,0.0,False
+Sierra Leone,2013,0.16,0.16,0.0,False
+Sierra Leone,2014,0.15,0.15,0.0,False
+Sierra Leone,2015,0.16,0.16,0.0,False
+Sierra Leone,2016,0.21,0.21000000000000002,-0.0,False
+Sierra Leone,2017,0.23,0.23,0.0,False
+Sierra Leone,2018,0.27,0.27,0.0,False
+Sierra Leone,2019,0.2,0.2,0.0,False
+Sierra Leone,2020,0.2,0.2,0.0,False
+Sierra Leone,2021,0.2,0.2,0.0,False
+Sierra Leone,2022,0.2,0.2,0.0,False
+Sierra Leone,2023,0.21,0.21,0.0,False
+Sierra Leone,2024,0.21,0.21,0.0,False
+Togo,2000,0.18,0.18,0.0,False
+Togo,2001,0.13,0.13,0.0,False
+Togo,2002,0.16,0.16,0.0,False
+Togo,2003,0.18,0.18,0.0,False
+Togo,2004,0.19,0.19,0.0,False
+Togo,2005,0.19,0.19,0.0,False
+Togo,2006,0.22,0.22,0.0,False
+Togo,2007,0.19,0.19,0.0,False
+Togo,2008,0.13,0.13,0.0,False
+Togo,2009,0.15,0.15,0.0,False
+Togo,2010,0.22,0.22,0.0,False
+Togo,2011,0.21,0.21000000000000002,-0.0,False
+Togo,2012,0.32,0.31999999999999995,0.0,False
+Togo,2013,0.32,0.32,0.0,False
+Togo,2014,0.35,0.35,0.0,False
+Togo,2015,0.44,0.44,0.0,False
+Togo,2016,0.94,0.94,0.0,False
+Togo,2017,0.81,0.8099999999999999,0.0,False
+Togo,2018,0.6,0.6000000000000001,-0.0,False
+Togo,2019,0.61,0.6100000000000001,-0.0,False
+Togo,2020,0.61,0.61,0.0,False
+Togo,2021,0.71,0.71,0.0,False
+Togo,2022,0.9,0.8999999999999999,0.0,False
+Togo,2023,0.71,0.71,0.0,False
+Togo,2024,0.71,0.71,0.0,False

@@ -1,0 +1,3385 @@
+country,year,source,generation_twh
+Benin,2000,Coal,0.0
+Benin,2001,Coal,0.0
+Benin,2002,Coal,0.0
+Benin,2003,Coal,0.0
+Benin,2004,Coal,0.0
+Benin,2005,Coal,0.0
+Benin,2006,Coal,0.0
+Benin,2007,Coal,0.0
+Benin,2008,Coal,0.0
+Benin,2009,Coal,0.0
+Benin,2010,Coal,0.0
+Benin,2011,Coal,0.0
+Benin,2012,Coal,0.0
+Benin,2013,Coal,0.0
+Benin,2014,Coal,0.0
+Benin,2015,Coal,0.0
+Benin,2016,Coal,0.0
+Benin,2017,Coal,0.0
+Benin,2018,Coal,0.0
+Benin,2019,Coal,0.0
+Benin,2020,Coal,0.0
+Benin,2021,Coal,0.0
+Benin,2022,Coal,0.0
+Benin,2023,Coal,0.0
+Benin,2024,Coal,0.0
+Burkina Faso,2000,Coal,0.0
+Burkina Faso,2001,Coal,0.0
+Burkina Faso,2002,Coal,0.0
+Burkina Faso,2003,Coal,0.0
+Burkina Faso,2004,Coal,0.0
+Burkina Faso,2005,Coal,0.0
+Burkina Faso,2006,Coal,0.0
+Burkina Faso,2007,Coal,0.0
+Burkina Faso,2008,Coal,0.0
+Burkina Faso,2009,Coal,0.0
+Burkina Faso,2010,Coal,0.0
+Burkina Faso,2011,Coal,0.0
+Burkina Faso,2012,Coal,0.0
+Burkina Faso,2013,Coal,0.0
+Burkina Faso,2014,Coal,0.0
+Burkina Faso,2015,Coal,0.0
+Burkina Faso,2016,Coal,0.0
+Burkina Faso,2017,Coal,0.0
+Burkina Faso,2018,Coal,0.0
+Burkina Faso,2019,Coal,0.0
+Burkina Faso,2020,Coal,0.0
+Burkina Faso,2021,Coal,0.0
+Burkina Faso,2022,Coal,0.0
+Burkina Faso,2023,Coal,0.0
+Burkina Faso,2024,Coal,0.0
+Cape Verde,2000,Coal,0.0
+Cape Verde,2001,Coal,0.0
+Cape Verde,2002,Coal,0.0
+Cape Verde,2003,Coal,0.0
+Cape Verde,2004,Coal,0.0
+Cape Verde,2005,Coal,0.0
+Cape Verde,2006,Coal,0.0
+Cape Verde,2007,Coal,0.0
+Cape Verde,2008,Coal,0.0
+Cape Verde,2009,Coal,0.0
+Cape Verde,2010,Coal,0.0
+Cape Verde,2011,Coal,0.0
+Cape Verde,2012,Coal,0.0
+Cape Verde,2013,Coal,0.0
+Cape Verde,2014,Coal,0.0
+Cape Verde,2015,Coal,0.0
+Cape Verde,2016,Coal,0.0
+Cape Verde,2017,Coal,0.0
+Cape Verde,2018,Coal,0.0
+Cape Verde,2019,Coal,0.0
+Cape Verde,2020,Coal,0.0
+Cape Verde,2021,Coal,0.0
+Cape Verde,2022,Coal,0.0
+Cape Verde,2023,Coal,0.0
+Cape Verde,2024,Coal,0.0
+Cote d'Ivoire,2000,Coal,0.0
+Cote d'Ivoire,2001,Coal,0.0
+Cote d'Ivoire,2002,Coal,0.0
+Cote d'Ivoire,2003,Coal,0.0
+Cote d'Ivoire,2004,Coal,0.0
+Cote d'Ivoire,2005,Coal,0.0
+Cote d'Ivoire,2006,Coal,0.0
+Cote d'Ivoire,2007,Coal,0.0
+Cote d'Ivoire,2008,Coal,0.0
+Cote d'Ivoire,2009,Coal,0.0
+Cote d'Ivoire,2010,Coal,0.0
+Cote d'Ivoire,2011,Coal,0.0
+Cote d'Ivoire,2012,Coal,0.0
+Cote d'Ivoire,2013,Coal,0.0
+Cote d'Ivoire,2014,Coal,0.0
+Cote d'Ivoire,2015,Coal,0.0
+Cote d'Ivoire,2016,Coal,0.0
+Cote d'Ivoire,2017,Coal,0.0
+Cote d'Ivoire,2018,Coal,0.0
+Cote d'Ivoire,2019,Coal,0.0
+Cote d'Ivoire,2020,Coal,0.0
+Cote d'Ivoire,2021,Coal,0.0
+Cote d'Ivoire,2022,Coal,0.0
+Cote d'Ivoire,2023,Coal,0.0
+Cote d'Ivoire,2024,Coal,0.0
+Gambia,2000,Coal,0.0
+Gambia,2001,Coal,0.0
+Gambia,2002,Coal,0.0
+Gambia,2003,Coal,0.0
+Gambia,2004,Coal,0.0
+Gambia,2005,Coal,0.0
+Gambia,2006,Coal,0.0
+Gambia,2007,Coal,0.0
+Gambia,2008,Coal,0.0
+Gambia,2009,Coal,0.0
+Gambia,2010,Coal,0.0
+Gambia,2011,Coal,0.0
+Gambia,2012,Coal,0.0
+Gambia,2013,Coal,0.0
+Gambia,2014,Coal,0.0
+Gambia,2015,Coal,0.0
+Gambia,2016,Coal,0.0
+Gambia,2017,Coal,0.0
+Gambia,2018,Coal,0.0
+Gambia,2019,Coal,0.0
+Gambia,2020,Coal,0.0
+Gambia,2021,Coal,0.0
+Gambia,2022,Coal,0.0
+Gambia,2023,Coal,0.0
+Gambia,2024,Coal,0.0
+Ghana,2000,Coal,0.0
+Ghana,2001,Coal,0.0
+Ghana,2002,Coal,0.0
+Ghana,2003,Coal,0.0
+Ghana,2004,Coal,0.0
+Ghana,2005,Coal,0.0
+Ghana,2006,Coal,0.0
+Ghana,2007,Coal,0.0
+Ghana,2008,Coal,0.0
+Ghana,2009,Coal,0.0
+Ghana,2010,Coal,0.0
+Ghana,2011,Coal,0.0
+Ghana,2012,Coal,0.0
+Ghana,2013,Coal,0.0
+Ghana,2014,Coal,0.0
+Ghana,2015,Coal,0.0
+Ghana,2016,Coal,0.0
+Ghana,2017,Coal,0.0
+Ghana,2018,Coal,0.0
+Ghana,2019,Coal,0.0
+Ghana,2020,Coal,0.0
+Ghana,2021,Coal,0.0
+Ghana,2022,Coal,0.0
+Ghana,2023,Coal,0.0
+Ghana,2024,Coal,0.0
+Guinea,2000,Coal,0.0
+Guinea,2001,Coal,0.0
+Guinea,2002,Coal,0.0
+Guinea,2003,Coal,0.0
+Guinea,2004,Coal,0.0
+Guinea,2005,Coal,0.0
+Guinea,2006,Coal,0.0
+Guinea,2007,Coal,0.0
+Guinea,2008,Coal,0.0
+Guinea,2009,Coal,0.0
+Guinea,2010,Coal,0.0
+Guinea,2011,Coal,0.0
+Guinea,2012,Coal,0.0
+Guinea,2013,Coal,0.0
+Guinea,2014,Coal,0.0
+Guinea,2015,Coal,0.0
+Guinea,2016,Coal,0.0
+Guinea,2017,Coal,0.0
+Guinea,2018,Coal,0.0
+Guinea,2019,Coal,0.0
+Guinea,2020,Coal,0.0
+Guinea,2021,Coal,0.0
+Guinea,2022,Coal,0.0
+Guinea,2023,Coal,0.0
+Guinea,2024,Coal,0.0
+Guinea-Bissau,2000,Coal,0.0
+Guinea-Bissau,2001,Coal,0.0
+Guinea-Bissau,2002,Coal,0.0
+Guinea-Bissau,2003,Coal,0.0
+Guinea-Bissau,2004,Coal,0.0
+Guinea-Bissau,2005,Coal,0.0
+Guinea-Bissau,2006,Coal,0.0
+Guinea-Bissau,2007,Coal,0.0
+Guinea-Bissau,2008,Coal,0.0
+Guinea-Bissau,2009,Coal,0.0
+Guinea-Bissau,2010,Coal,0.0
+Guinea-Bissau,2011,Coal,0.0
+Guinea-Bissau,2012,Coal,0.0
+Guinea-Bissau,2013,Coal,0.0
+Guinea-Bissau,2014,Coal,0.0
+Guinea-Bissau,2015,Coal,0.0
+Guinea-Bissau,2016,Coal,0.0
+Guinea-Bissau,2017,Coal,0.0
+Guinea-Bissau,2018,Coal,0.0
+Guinea-Bissau,2019,Coal,0.0
+Guinea-Bissau,2020,Coal,0.0
+Guinea-Bissau,2021,Coal,0.0
+Guinea-Bissau,2022,Coal,0.0
+Guinea-Bissau,2023,Coal,0.0
+Guinea-Bissau,2024,Coal,0.0
+Liberia,2000,Coal,0.0
+Liberia,2001,Coal,0.0
+Liberia,2002,Coal,0.0
+Liberia,2003,Coal,0.0
+Liberia,2004,Coal,0.0
+Liberia,2005,Coal,0.0
+Liberia,2006,Coal,0.0
+Liberia,2007,Coal,0.0
+Liberia,2008,Coal,0.0
+Liberia,2009,Coal,0.0
+Liberia,2010,Coal,0.0
+Liberia,2011,Coal,0.0
+Liberia,2012,Coal,0.0
+Liberia,2013,Coal,0.0
+Liberia,2014,Coal,0.0
+Liberia,2015,Coal,0.0
+Liberia,2016,Coal,0.0
+Liberia,2017,Coal,0.0
+Liberia,2018,Coal,0.0
+Liberia,2019,Coal,0.0
+Liberia,2020,Coal,0.0
+Liberia,2021,Coal,0.0
+Liberia,2022,Coal,0.0
+Liberia,2023,Coal,0.0
+Liberia,2024,Coal,0.0
+Mali,2000,Coal,0.0
+Mali,2001,Coal,0.0
+Mali,2002,Coal,0.0
+Mali,2003,Coal,0.0
+Mali,2004,Coal,0.0
+Mali,2005,Coal,0.0
+Mali,2006,Coal,0.0
+Mali,2007,Coal,0.0
+Mali,2008,Coal,0.0
+Mali,2009,Coal,0.0
+Mali,2010,Coal,0.0
+Mali,2011,Coal,0.0
+Mali,2012,Coal,0.0
+Mali,2013,Coal,0.0
+Mali,2014,Coal,0.0
+Mali,2015,Coal,0.0
+Mali,2016,Coal,0.0
+Mali,2017,Coal,0.0
+Mali,2018,Coal,0.0
+Mali,2019,Coal,0.0
+Mali,2020,Coal,0.0
+Mali,2021,Coal,0.0
+Mali,2022,Coal,0.0
+Mali,2023,Coal,0.0
+Mali,2024,Coal,0.0
+Niger,2000,Coal,0.14
+Niger,2001,Coal,0.13
+Niger,2002,Coal,0.14
+Niger,2003,Coal,0.15
+Niger,2004,Coal,0.15
+Niger,2005,Coal,0.16
+Niger,2006,Coal,0.17
+Niger,2007,Coal,0.15
+Niger,2008,Coal,0.17
+Niger,2009,Coal,0.19
+Niger,2010,Coal,0.2
+Niger,2011,Coal,0.25
+Niger,2012,Coal,0.25
+Niger,2013,Coal,0.24
+Niger,2014,Coal,0.25
+Niger,2015,Coal,0.22
+Niger,2016,Coal,0.22
+Niger,2017,Coal,0.21
+Niger,2018,Coal,0.19
+Niger,2019,Coal,0.2
+Niger,2020,Coal,0.21
+Niger,2021,Coal,0.19
+Niger,2022,Coal,0.18
+Niger,2023,Coal,0.17
+Niger,2024,Coal,0.17
+Nigeria,2000,Coal,0.0
+Nigeria,2001,Coal,0.0
+Nigeria,2002,Coal,0.0
+Nigeria,2003,Coal,0.0
+Nigeria,2004,Coal,0.0
+Nigeria,2005,Coal,0.0
+Nigeria,2006,Coal,0.0
+Nigeria,2007,Coal,0.0
+Nigeria,2008,Coal,0.0
+Nigeria,2009,Coal,0.0
+Nigeria,2010,Coal,0.0
+Nigeria,2011,Coal,0.0
+Nigeria,2012,Coal,0.0
+Nigeria,2013,Coal,0.0
+Nigeria,2014,Coal,0.0
+Nigeria,2015,Coal,0.0
+Nigeria,2016,Coal,0.0
+Nigeria,2017,Coal,0.0
+Nigeria,2018,Coal,0.0
+Nigeria,2019,Coal,0.0
+Nigeria,2020,Coal,0.0
+Nigeria,2021,Coal,0.0
+Nigeria,2022,Coal,0.0
+Nigeria,2023,Coal,0.0
+Nigeria,2024,Coal,0.0
+Nigeria,2025,Coal,0.0
+Senegal,2000,Coal,0.0
+Senegal,2001,Coal,0.0
+Senegal,2002,Coal,0.0
+Senegal,2003,Coal,0.0
+Senegal,2004,Coal,0.0
+Senegal,2005,Coal,0.0
+Senegal,2006,Coal,0.0
+Senegal,2007,Coal,0.0
+Senegal,2008,Coal,0.0
+Senegal,2009,Coal,0.0
+Senegal,2010,Coal,0.0
+Senegal,2011,Coal,0.0
+Senegal,2012,Coal,0.0
+Senegal,2013,Coal,0.0
+Senegal,2014,Coal,0.02
+Senegal,2015,Coal,0.2
+Senegal,2016,Coal,0.39
+Senegal,2017,Coal,0.31
+Senegal,2018,Coal,0.49
+Senegal,2019,Coal,0.76
+Senegal,2020,Coal,0.15
+Senegal,2021,Coal,0.4
+Senegal,2022,Coal,0.47
+Senegal,2023,Coal,0.09
+Senegal,2024,Coal,0.1
+Sierra Leone,2000,Coal,0.0
+Sierra Leone,2001,Coal,0.0
+Sierra Leone,2002,Coal,0.0
+Sierra Leone,2003,Coal,0.0
+Sierra Leone,2004,Coal,0.0
+Sierra Leone,2005,Coal,0.0
+Sierra Leone,2006,Coal,0.0
+Sierra Leone,2007,Coal,0.0
+Sierra Leone,2008,Coal,0.0
+Sierra Leone,2009,Coal,0.0
+Sierra Leone,2010,Coal,0.0
+Sierra Leone,2011,Coal,0.0
+Sierra Leone,2012,Coal,0.0
+Sierra Leone,2013,Coal,0.0
+Sierra Leone,2014,Coal,0.0
+Sierra Leone,2015,Coal,0.0
+Sierra Leone,2016,Coal,0.0
+Sierra Leone,2017,Coal,0.0
+Sierra Leone,2018,Coal,0.0
+Sierra Leone,2019,Coal,0.0
+Sierra Leone,2020,Coal,0.0
+Sierra Leone,2021,Coal,0.0
+Sierra Leone,2022,Coal,0.0
+Sierra Leone,2023,Coal,0.0
+Sierra Leone,2024,Coal,0.0
+Togo,2000,Coal,0.0
+Togo,2001,Coal,0.0
+Togo,2002,Coal,0.0
+Togo,2003,Coal,0.0
+Togo,2004,Coal,0.0
+Togo,2005,Coal,0.0
+Togo,2006,Coal,0.0
+Togo,2007,Coal,0.0
+Togo,2008,Coal,0.0
+Togo,2009,Coal,0.0
+Togo,2010,Coal,0.0
+Togo,2011,Coal,0.0
+Togo,2012,Coal,0.0
+Togo,2013,Coal,0.0
+Togo,2014,Coal,0.0
+Togo,2015,Coal,0.0
+Togo,2016,Coal,0.0
+Togo,2017,Coal,0.0
+Togo,2018,Coal,0.0
+Togo,2019,Coal,0.0
+Togo,2020,Coal,0.0
+Togo,2021,Coal,0.0
+Togo,2022,Coal,0.0
+Togo,2023,Coal,0.0
+Togo,2024,Coal,0.0
+Benin,2000,Gas,0.0
+Benin,2001,Gas,0.0
+Benin,2002,Gas,0.0
+Benin,2003,Gas,0.0
+Benin,2004,Gas,0.0
+Benin,2005,Gas,0.0
+Benin,2006,Gas,0.0
+Benin,2007,Gas,0.0
+Benin,2008,Gas,0.0
+Benin,2009,Gas,0.0
+Benin,2010,Gas,0.0
+Benin,2011,Gas,0.0
+Benin,2012,Gas,0.0
+Benin,2013,Gas,0.04
+Benin,2014,Gas,0.1
+Benin,2015,Gas,0.11
+Benin,2016,Gas,0.01
+Benin,2017,Gas,0.14
+Benin,2018,Gas,0.06
+Benin,2019,Gas,0.32
+Benin,2020,Gas,0.75
+Benin,2021,Gas,0.89
+Benin,2022,Gas,0.73
+Benin,2023,Gas,0.73
+Benin,2024,Gas,0.73
+Burkina Faso,2000,Gas,0.0
+Burkina Faso,2001,Gas,0.0
+Burkina Faso,2002,Gas,0.0
+Burkina Faso,2003,Gas,0.0
+Burkina Faso,2004,Gas,0.0
+Burkina Faso,2005,Gas,0.0
+Burkina Faso,2006,Gas,0.0
+Burkina Faso,2007,Gas,0.0
+Burkina Faso,2008,Gas,0.0
+Burkina Faso,2009,Gas,0.0
+Burkina Faso,2010,Gas,0.0
+Burkina Faso,2011,Gas,0.0
+Burkina Faso,2012,Gas,0.0
+Burkina Faso,2013,Gas,0.0
+Burkina Faso,2014,Gas,0.0
+Burkina Faso,2015,Gas,0.0
+Burkina Faso,2016,Gas,0.0
+Burkina Faso,2017,Gas,0.0
+Burkina Faso,2018,Gas,0.0
+Burkina Faso,2019,Gas,0.0
+Burkina Faso,2020,Gas,0.0
+Burkina Faso,2021,Gas,0.0
+Burkina Faso,2022,Gas,0.0
+Burkina Faso,2023,Gas,0.0
+Burkina Faso,2024,Gas,0.0
+Cape Verde,2000,Gas,0.0
+Cape Verde,2001,Gas,0.0
+Cape Verde,2002,Gas,0.0
+Cape Verde,2003,Gas,0.0
+Cape Verde,2004,Gas,0.0
+Cape Verde,2005,Gas,0.0
+Cape Verde,2006,Gas,0.0
+Cape Verde,2007,Gas,0.0
+Cape Verde,2008,Gas,0.0
+Cape Verde,2009,Gas,0.0
+Cape Verde,2010,Gas,0.0
+Cape Verde,2011,Gas,0.0
+Cape Verde,2012,Gas,0.0
+Cape Verde,2013,Gas,0.0
+Cape Verde,2014,Gas,0.0
+Cape Verde,2015,Gas,0.0
+Cape Verde,2016,Gas,0.0
+Cape Verde,2017,Gas,0.0
+Cape Verde,2018,Gas,0.0
+Cape Verde,2019,Gas,0.0
+Cape Verde,2020,Gas,0.0
+Cape Verde,2021,Gas,0.0
+Cape Verde,2022,Gas,0.0
+Cape Verde,2023,Gas,0.0
+Cape Verde,2024,Gas,0.0
+Cote d'Ivoire,2000,Gas,3.04
+Cote d'Ivoire,2001,Gas,3.09
+Cote d'Ivoire,2002,Gas,3.57
+Cote d'Ivoire,2003,Gas,3.26
+Cote d'Ivoire,2004,Gas,3.65
+Cote d'Ivoire,2005,Gas,4.13
+Cote d'Ivoire,2006,Gas,4.02
+Cote d'Ivoire,2007,Gas,3.7
+Cote d'Ivoire,2008,Gas,3.78
+Cote d'Ivoire,2009,Gas,3.66
+Cote d'Ivoire,2010,Gas,4.19
+Cote d'Ivoire,2011,Gas,4.23
+Cote d'Ivoire,2012,Gas,4.73
+Cote d'Ivoire,2013,Gas,5.77
+Cote d'Ivoire,2014,Gas,5.8
+Cote d'Ivoire,2015,Gas,6.8
+Cote d'Ivoire,2016,Gas,8.48
+Cote d'Ivoire,2017,Gas,7.89
+Cote d'Ivoire,2018,Gas,7.03
+Cote d'Ivoire,2019,Gas,7.12
+Cote d'Ivoire,2020,Gas,7.8
+Cote d'Ivoire,2021,Gas,8.62
+Cote d'Ivoire,2022,Gas,9.14
+Cote d'Ivoire,2023,Gas,7.65
+Cote d'Ivoire,2024,Gas,7.65
+Gambia,2000,Gas,0.0
+Gambia,2001,Gas,0.0
+Gambia,2002,Gas,0.0
+Gambia,2003,Gas,0.0
+Gambia,2004,Gas,0.0
+Gambia,2005,Gas,0.0
+Gambia,2006,Gas,0.0
+Gambia,2007,Gas,0.0
+Gambia,2008,Gas,0.0
+Gambia,2009,Gas,0.0
+Gambia,2010,Gas,0.0
+Gambia,2011,Gas,0.0
+Gambia,2012,Gas,0.0
+Gambia,2013,Gas,0.0
+Gambia,2014,Gas,0.0
+Gambia,2015,Gas,0.0
+Gambia,2016,Gas,0.0
+Gambia,2017,Gas,0.0
+Gambia,2018,Gas,0.0
+Gambia,2019,Gas,0.0
+Gambia,2020,Gas,0.0
+Gambia,2021,Gas,0.0
+Gambia,2022,Gas,0.0
+Gambia,2023,Gas,0.0
+Gambia,2024,Gas,0.0
+Ghana,2000,Gas,0.0
+Ghana,2001,Gas,0.0
+Ghana,2002,Gas,0.0
+Ghana,2003,Gas,0.0
+Ghana,2004,Gas,0.0
+Ghana,2005,Gas,0.0
+Ghana,2006,Gas,0.0
+Ghana,2007,Gas,0.0
+Ghana,2008,Gas,0.0
+Ghana,2009,Gas,0.02
+Ghana,2010,Gas,1.3
+Ghana,2011,Gas,2.89
+Ghana,2012,Gas,2.04
+Ghana,2013,Gas,1.48
+Ghana,2014,Gas,2.79
+Ghana,2015,Gas,4.86
+Ghana,2016,Gas,4.0
+Ghana,2017,Gas,3.99
+Ghana,2018,Gas,5.12
+Ghana,2019,Gas,7.19
+Ghana,2020,Gas,11.59
+Ghana,2021,Gas,13.8
+Ghana,2022,Gas,14.23
+Ghana,2023,Gas,14.39
+Ghana,2024,Gas,14.91
+Guinea,2000,Gas,0.0
+Guinea,2001,Gas,0.0
+Guinea,2002,Gas,0.0
+Guinea,2003,Gas,0.0
+Guinea,2004,Gas,0.0
+Guinea,2005,Gas,0.0
+Guinea,2006,Gas,0.0
+Guinea,2007,Gas,0.0
+Guinea,2008,Gas,0.0
+Guinea,2009,Gas,0.0
+Guinea,2010,Gas,0.0
+Guinea,2011,Gas,0.0
+Guinea,2012,Gas,0.0
+Guinea,2013,Gas,0.0
+Guinea,2014,Gas,0.0
+Guinea,2015,Gas,0.0
+Guinea,2016,Gas,0.0
+Guinea,2017,Gas,0.0
+Guinea,2018,Gas,0.0
+Guinea,2019,Gas,0.0
+Guinea,2020,Gas,0.0
+Guinea,2021,Gas,0.0
+Guinea,2022,Gas,0.0
+Guinea,2023,Gas,0.0
+Guinea,2024,Gas,0.0
+Guinea-Bissau,2000,Gas,0.0
+Guinea-Bissau,2001,Gas,0.0
+Guinea-Bissau,2002,Gas,0.0
+Guinea-Bissau,2003,Gas,0.0
+Guinea-Bissau,2004,Gas,0.0
+Guinea-Bissau,2005,Gas,0.0
+Guinea-Bissau,2006,Gas,0.0
+Guinea-Bissau,2007,Gas,0.0
+Guinea-Bissau,2008,Gas,0.0
+Guinea-Bissau,2009,Gas,0.0
+Guinea-Bissau,2010,Gas,0.0
+Guinea-Bissau,2011,Gas,0.0
+Guinea-Bissau,2012,Gas,0.0
+Guinea-Bissau,2013,Gas,0.0
+Guinea-Bissau,2014,Gas,0.0
+Guinea-Bissau,2015,Gas,0.0
+Guinea-Bissau,2016,Gas,0.0
+Guinea-Bissau,2017,Gas,0.0
+Guinea-Bissau,2018,Gas,0.0
+Guinea-Bissau,2019,Gas,0.0
+Guinea-Bissau,2020,Gas,0.0
+Guinea-Bissau,2021,Gas,0.0
+Guinea-Bissau,2022,Gas,0.0
+Guinea-Bissau,2023,Gas,0.0
+Guinea-Bissau,2024,Gas,0.0
+Liberia,2000,Gas,0.0
+Liberia,2001,Gas,0.0
+Liberia,2002,Gas,0.0
+Liberia,2003,Gas,0.0
+Liberia,2004,Gas,0.0
+Liberia,2005,Gas,0.0
+Liberia,2006,Gas,0.0
+Liberia,2007,Gas,0.0
+Liberia,2008,Gas,0.0
+Liberia,2009,Gas,0.0
+Liberia,2010,Gas,0.0
+Liberia,2011,Gas,0.0
+Liberia,2012,Gas,0.0
+Liberia,2013,Gas,0.0
+Liberia,2014,Gas,0.0
+Liberia,2015,Gas,0.0
+Liberia,2016,Gas,0.0
+Liberia,2017,Gas,0.0
+Liberia,2018,Gas,0.0
+Liberia,2019,Gas,0.0
+Liberia,2020,Gas,0.0
+Liberia,2021,Gas,0.0
+Liberia,2022,Gas,0.0
+Liberia,2023,Gas,0.0
+Liberia,2024,Gas,0.0
+Mali,2000,Gas,0.0
+Mali,2001,Gas,0.0
+Mali,2002,Gas,0.0
+Mali,2003,Gas,0.0
+Mali,2004,Gas,0.0
+Mali,2005,Gas,0.0
+Mali,2006,Gas,0.0
+Mali,2007,Gas,0.0
+Mali,2008,Gas,0.0
+Mali,2009,Gas,0.0
+Mali,2010,Gas,0.0
+Mali,2011,Gas,0.0
+Mali,2012,Gas,0.0
+Mali,2013,Gas,0.0
+Mali,2014,Gas,0.0
+Mali,2015,Gas,0.0
+Mali,2016,Gas,0.0
+Mali,2017,Gas,0.0
+Mali,2018,Gas,0.0
+Mali,2019,Gas,0.0
+Mali,2020,Gas,0.0
+Mali,2021,Gas,0.0
+Mali,2022,Gas,0.0
+Mali,2023,Gas,0.0
+Mali,2024,Gas,0.0
+Niger,2000,Gas,0.0
+Niger,2001,Gas,0.0
+Niger,2002,Gas,0.0
+Niger,2003,Gas,0.0
+Niger,2004,Gas,0.0
+Niger,2005,Gas,0.0
+Niger,2006,Gas,0.0
+Niger,2007,Gas,0.0
+Niger,2008,Gas,0.0
+Niger,2009,Gas,0.0
+Niger,2010,Gas,0.0
+Niger,2011,Gas,0.0
+Niger,2012,Gas,0.0
+Niger,2013,Gas,0.0
+Niger,2014,Gas,0.0
+Niger,2015,Gas,0.0
+Niger,2016,Gas,0.0
+Niger,2017,Gas,0.0
+Niger,2018,Gas,0.04
+Niger,2019,Gas,0.05
+Niger,2020,Gas,0.05
+Niger,2021,Gas,0.05
+Niger,2022,Gas,0.05
+Niger,2023,Gas,0.05
+Niger,2024,Gas,0.05
+Nigeria,2000,Gas,9.1
+Nigeria,2001,Gas,9.55
+Nigeria,2002,Gas,13.31
+Nigeria,2003,Gas,12.74
+Nigeria,2004,Gas,16.17
+Nigeria,2005,Gas,15.77
+Nigeria,2006,Gas,16.85
+Nigeria,2007,Gas,16.75
+Nigeria,2008,Gas,15.39
+Nigeria,2009,Gas,15.25
+Nigeria,2010,Gas,19.75
+Nigeria,2011,Gas,21.15
+Nigeria,2012,Gas,23.05
+Nigeria,2013,Gas,23.56
+Nigeria,2014,Gas,26.89
+Nigeria,2015,Gas,26.7
+Nigeria,2016,Gas,28.33
+Nigeria,2017,Gas,24.44
+Nigeria,2018,Gas,28.94
+Nigeria,2019,Gas,27.95
+Nigeria,2020,Gas,30.19
+Nigeria,2021,Gas,31.1
+Nigeria,2022,Gas,28.61
+Nigeria,2023,Gas,31.64
+Nigeria,2024,Gas,28.17
+Nigeria,2025,Gas,28.53
+Senegal,2000,Gas,0.0
+Senegal,2001,Gas,0.0
+Senegal,2002,Gas,0.01
+Senegal,2003,Gas,0.05
+Senegal,2004,Gas,0.06
+Senegal,2005,Gas,0.06
+Senegal,2006,Gas,0.05
+Senegal,2007,Gas,0.05
+Senegal,2008,Gas,0.05
+Senegal,2009,Gas,0.05
+Senegal,2010,Gas,0.08
+Senegal,2011,Gas,0.06
+Senegal,2012,Gas,0.14
+Senegal,2013,Gas,0.15
+Senegal,2014,Gas,0.13
+Senegal,2015,Gas,0.08
+Senegal,2016,Gas,0.08
+Senegal,2017,Gas,0.06
+Senegal,2018,Gas,0.04
+Senegal,2019,Gas,0.06
+Senegal,2020,Gas,0.05
+Senegal,2021,Gas,0.02
+Senegal,2022,Gas,0.02
+Senegal,2023,Gas,0.02
+Senegal,2024,Gas,0.02
+Sierra Leone,2000,Gas,0.0
+Sierra Leone,2001,Gas,0.0
+Sierra Leone,2002,Gas,0.0
+Sierra Leone,2003,Gas,0.0
+Sierra Leone,2004,Gas,0.0
+Sierra Leone,2005,Gas,0.0
+Sierra Leone,2006,Gas,0.0
+Sierra Leone,2007,Gas,0.0
+Sierra Leone,2008,Gas,0.0
+Sierra Leone,2009,Gas,0.0
+Sierra Leone,2010,Gas,0.0
+Sierra Leone,2011,Gas,0.0
+Sierra Leone,2012,Gas,0.0
+Sierra Leone,2013,Gas,0.0
+Sierra Leone,2014,Gas,0.0
+Sierra Leone,2015,Gas,0.0
+Sierra Leone,2016,Gas,0.0
+Sierra Leone,2017,Gas,0.0
+Sierra Leone,2018,Gas,0.0
+Sierra Leone,2019,Gas,0.0
+Sierra Leone,2020,Gas,0.0
+Sierra Leone,2021,Gas,0.0
+Sierra Leone,2022,Gas,0.0
+Sierra Leone,2023,Gas,0.0
+Sierra Leone,2024,Gas,0.0
+Togo,2000,Gas,0.0
+Togo,2001,Gas,0.0
+Togo,2002,Gas,0.0
+Togo,2003,Gas,0.0
+Togo,2004,Gas,0.0
+Togo,2005,Gas,0.0
+Togo,2006,Gas,0.0
+Togo,2007,Gas,0.0
+Togo,2008,Gas,0.0
+Togo,2009,Gas,0.0
+Togo,2010,Gas,0.0
+Togo,2011,Gas,0.03
+Togo,2012,Gas,0.08
+Togo,2013,Gas,0.07
+Togo,2014,Gas,0.05
+Togo,2015,Gas,0.18
+Togo,2016,Gas,0.03
+Togo,2017,Gas,0.13
+Togo,2018,Gas,0.21
+Togo,2019,Gas,0.46
+Togo,2020,Gas,0.46
+Togo,2021,Gas,0.48
+Togo,2022,Gas,0.65
+Togo,2023,Gas,0.52
+Togo,2024,Gas,0.5
+Benin,2000,Oil,0.08
+Benin,2001,Oil,0.06
+Benin,2002,Oil,0.06
+Benin,2003,Oil,0.08
+Benin,2004,Oil,0.08
+Benin,2005,Oil,0.11
+Benin,2006,Oil,0.15
+Benin,2007,Oil,0.22
+Benin,2008,Oil,0.23
+Benin,2009,Oil,0.13
+Benin,2010,Oil,0.11
+Benin,2011,Oil,0.1
+Benin,2012,Oil,0.05
+Benin,2013,Oil,0.09
+Benin,2014,Oil,0.24
+Benin,2015,Oil,0.21
+Benin,2016,Oil,0.26
+Benin,2017,Oil,0.18
+Benin,2018,Oil,0.13
+Benin,2019,Oil,0.21
+Benin,2020,Oil,0.23
+Benin,2021,Oil,0.22
+Benin,2022,Oil,0.24
+Benin,2023,Oil,0.24
+Benin,2024,Oil,0.24
+Burkina Faso,2000,Oil,0.29
+Burkina Faso,2001,Oil,0.31
+Burkina Faso,2002,Oil,0.3
+Burkina Faso,2003,Oil,0.35
+Burkina Faso,2004,Oil,0.37
+Burkina Faso,2005,Oil,0.42
+Burkina Faso,2006,Oil,0.47
+Burkina Faso,2007,Oil,0.5
+Burkina Faso,2008,Oil,0.48
+Burkina Faso,2009,Oil,0.57
+Burkina Faso,2010,Oil,0.45
+Burkina Faso,2011,Oil,0.45
+Burkina Faso,2012,Oil,0.53
+Burkina Faso,2013,Oil,0.63
+Burkina Faso,2014,Oil,0.78
+Burkina Faso,2015,Oil,0.91
+Burkina Faso,2016,Oil,0.83
+Burkina Faso,2017,Oil,0.96
+Burkina Faso,2018,Oil,1.6
+Burkina Faso,2019,Oil,1.34
+Burkina Faso,2020,Oil,1.29
+Burkina Faso,2021,Oil,1.4
+Burkina Faso,2022,Oil,1.43
+Burkina Faso,2023,Oil,1.42
+Burkina Faso,2024,Oil,1.4
+Cape Verde,2000,Oil,0.14
+Cape Verde,2001,Oil,0.16
+Cape Verde,2002,Oil,0.18
+Cape Verde,2003,Oil,0.19
+Cape Verde,2004,Oil,0.21
+Cape Verde,2005,Oil,0.23
+Cape Verde,2006,Oil,0.24
+Cape Verde,2007,Oil,0.26
+Cape Verde,2008,Oil,0.28
+Cape Verde,2009,Oil,0.3
+Cape Verde,2010,Oil,0.34
+Cape Verde,2011,Oil,0.34
+Cape Verde,2012,Oil,0.31
+Cape Verde,2013,Oil,0.32
+Cape Verde,2014,Oil,0.34
+Cape Verde,2015,Oil,0.34
+Cape Verde,2016,Oil,0.36
+Cape Verde,2017,Oil,0.35
+Cape Verde,2018,Oil,0.34
+Cape Verde,2019,Oil,0.36
+Cape Verde,2020,Oil,0.35
+Cape Verde,2021,Oil,0.35
+Cape Verde,2022,Oil,0.36
+Cape Verde,2023,Oil,0.36
+Cape Verde,2024,Oil,0.36
+Cote d'Ivoire,2000,Oil,0.01
+Cote d'Ivoire,2001,Oil,0.01
+Cote d'Ivoire,2002,Oil,0.01
+Cote d'Ivoire,2003,Oil,0.01
+Cote d'Ivoire,2004,Oil,0.01
+Cote d'Ivoire,2005,Oil,0.01
+Cote d'Ivoire,2006,Oil,0.02
+Cote d'Ivoire,2007,Oil,0.02
+Cote d'Ivoire,2008,Oil,0.01
+Cote d'Ivoire,2009,Oil,0.01
+Cote d'Ivoire,2010,Oil,0.09
+Cote d'Ivoire,2011,Oil,0.03
+Cote d'Ivoire,2012,Oil,0.43
+Cote d'Ivoire,2013,Oil,0.2
+Cote d'Ivoire,2014,Oil,0.51
+Cote d'Ivoire,2015,Oil,0.46
+Cote d'Ivoire,2016,Oil,0.07
+Cote d'Ivoire,2017,Oil,0.08
+Cote d'Ivoire,2018,Oil,0.01
+Cote d'Ivoire,2019,Oil,0.01
+Cote d'Ivoire,2020,Oil,0.02
+Cote d'Ivoire,2021,Oil,0.02
+Cote d'Ivoire,2022,Oil,0.02
+Cote d'Ivoire,2023,Oil,0.02
+Cote d'Ivoire,2024,Oil,0.02
+Gambia,2000,Oil,0.13
+Gambia,2001,Oil,0.15
+Gambia,2002,Oil,0.15
+Gambia,2003,Oil,0.17
+Gambia,2004,Oil,0.19
+Gambia,2005,Oil,0.2
+Gambia,2006,Oil,0.22
+Gambia,2007,Oil,0.23
+Gambia,2008,Oil,0.24
+Gambia,2009,Oil,0.24
+Gambia,2010,Oil,0.25
+Gambia,2011,Oil,0.25
+Gambia,2012,Oil,0.25
+Gambia,2013,Oil,0.25
+Gambia,2014,Oil,0.25
+Gambia,2015,Oil,0.28
+Gambia,2016,Oil,0.3
+Gambia,2017,Oil,0.31
+Gambia,2018,Oil,0.39
+Gambia,2019,Oil,0.46
+Gambia,2020,Oil,0.48
+Gambia,2021,Oil,0.5
+Gambia,2022,Oil,0.51
+Gambia,2023,Oil,0.51
+Gambia,2024,Oil,0.51
+Ghana,2000,Oil,0.62
+Ghana,2001,Oil,1.26
+Ghana,2002,Oil,2.27
+Ghana,2003,Oil,2.02
+Ghana,2004,Oil,0.76
+Ghana,2005,Oil,1.16
+Ghana,2006,Oil,2.82
+Ghana,2007,Oil,3.26
+Ghana,2008,Oil,2.17
+Ghana,2009,Oil,2.09
+Ghana,2010,Oil,1.87
+Ghana,2011,Oil,0.91
+Ghana,2012,Oil,2.1
+Ghana,2013,Oil,3.34
+Ghana,2014,Oil,1.97
+Ghana,2015,Oil,0.97
+Ghana,2016,Oil,3.61
+Ghana,2017,Oil,3.64
+Ghana,2018,Oil,3.72
+Ghana,2019,Oil,2.79
+Ghana,2020,Oil,0.77
+Ghana,2021,Oil,0.6
+Ghana,2022,Oil,0.62
+Ghana,2023,Oil,0.55
+Ghana,2024,Oil,0.57
+Guinea,2000,Oil,0.4
+Guinea,2001,Oil,0.41
+Guinea,2002,Oil,0.42
+Guinea,2003,Oil,0.46
+Guinea,2004,Oil,0.35
+Guinea,2005,Oil,0.3
+Guinea,2006,Oil,0.27
+Guinea,2007,Oil,0.25
+Guinea,2008,Oil,0.29
+Guinea,2009,Oil,0.28
+Guinea,2010,Oil,0.15
+Guinea,2011,Oil,0.14
+Guinea,2012,Oil,0.24
+Guinea,2013,Oil,0.17
+Guinea,2014,Oil,0.29
+Guinea,2015,Oil,0.24
+Guinea,2016,Oil,0.51
+Guinea,2017,Oil,0.54
+Guinea,2018,Oil,0.73
+Guinea,2019,Oil,0.74
+Guinea,2020,Oil,0.97
+Guinea,2021,Oil,0.98
+Guinea,2022,Oil,1.02
+Guinea,2023,Oil,1.02
+Guinea,2024,Oil,1.0
+Guinea-Bissau,2000,Oil,0.03
+Guinea-Bissau,2001,Oil,0.02
+Guinea-Bissau,2002,Oil,0.02
+Guinea-Bissau,2003,Oil,0.02
+Guinea-Bissau,2004,Oil,0.03
+Guinea-Bissau,2005,Oil,0.03
+Guinea-Bissau,2006,Oil,0.03
+Guinea-Bissau,2007,Oil,0.03
+Guinea-Bissau,2008,Oil,0.03
+Guinea-Bissau,2009,Oil,0.03
+Guinea-Bissau,2010,Oil,0.03
+Guinea-Bissau,2011,Oil,0.03
+Guinea-Bissau,2012,Oil,0.03
+Guinea-Bissau,2013,Oil,0.02
+Guinea-Bissau,2014,Oil,0.03
+Guinea-Bissau,2015,Oil,0.06
+Guinea-Bissau,2016,Oil,0.08
+Guinea-Bissau,2017,Oil,0.08
+Guinea-Bissau,2018,Oil,0.08
+Guinea-Bissau,2019,Oil,0.08
+Guinea-Bissau,2020,Oil,0.08
+Guinea-Bissau,2021,Oil,0.08
+Guinea-Bissau,2022,Oil,0.08
+Guinea-Bissau,2023,Oil,0.08
+Guinea-Bissau,2024,Oil,0.08
+Liberia,2000,Oil,0.2
+Liberia,2001,Oil,0.2
+Liberia,2002,Oil,0.2
+Liberia,2003,Oil,0.2
+Liberia,2004,Oil,0.2
+Liberia,2005,Oil,0.2
+Liberia,2006,Oil,0.2
+Liberia,2007,Oil,0.25
+Liberia,2008,Oil,0.25
+Liberia,2009,Oil,0.25
+Liberia,2010,Oil,0.25
+Liberia,2011,Oil,0.3
+Liberia,2012,Oil,0.3
+Liberia,2013,Oil,0.3
+Liberia,2014,Oil,0.3
+Liberia,2015,Oil,0.31
+Liberia,2016,Oil,0.3
+Liberia,2017,Oil,0.35
+Liberia,2018,Oil,0.28
+Liberia,2019,Oil,0.29
+Liberia,2020,Oil,0.32
+Liberia,2021,Oil,0.25
+Liberia,2022,Oil,0.26
+Liberia,2023,Oil,0.26
+Liberia,2024,Oil,0.26
+Mali,2000,Oil,0.78
+Mali,2001,Oil,0.79
+Mali,2002,Oil,0.82
+Mali,2003,Oil,0.83
+Mali,2004,Oil,0.96
+Mali,2005,Oil,0.99
+Mali,2006,Oil,1.04
+Mali,2007,Oil,1.06
+Mali,2008,Oil,1.19
+Mali,2009,Oil,0.84
+Mali,2010,Oil,1.2
+Mali,2011,Oil,0.94
+Mali,2012,Oil,0.99
+Mali,2013,Oil,1.01
+Mali,2014,Oil,1.05
+Mali,2015,Oil,1.3
+Mali,2016,Oil,1.45
+Mali,2017,Oil,1.87
+Mali,2018,Oil,2.16
+Mali,2019,Oil,2.35
+Mali,2020,Oil,2.33
+Mali,2021,Oil,2.4
+Mali,2022,Oil,2.48
+Mali,2023,Oil,4.82
+Mali,2024,Oil,4.8
+Niger,2000,Oil,0.07
+Niger,2001,Oil,0.05
+Niger,2002,Oil,0.05
+Niger,2003,Oil,0.05
+Niger,2004,Oil,0.05
+Niger,2005,Oil,0.07
+Niger,2006,Oil,0.05
+Niger,2007,Oil,0.07
+Niger,2008,Oil,0.05
+Niger,2009,Oil,0.07
+Niger,2010,Oil,0.09
+Niger,2011,Oil,0.09
+Niger,2012,Oil,0.14
+Niger,2013,Oil,0.2
+Niger,2014,Oil,0.19
+Niger,2015,Oil,0.31
+Niger,2016,Oil,0.47
+Niger,2017,Oil,0.34
+Niger,2018,Oil,0.29
+Niger,2019,Oil,0.4
+Niger,2020,Oil,0.39
+Niger,2021,Oil,0.45
+Niger,2022,Oil,0.54
+Niger,2023,Oil,0.73
+Niger,2024,Oil,0.7
+Nigeria,2000,Oil,0.0
+Nigeria,2001,Oil,0.0
+Nigeria,2002,Oil,0.0
+Nigeria,2003,Oil,0.0
+Nigeria,2004,Oil,0.0
+Nigeria,2005,Oil,0.0
+Nigeria,2006,Oil,0.0
+Nigeria,2007,Oil,0.0
+Nigeria,2008,Oil,0.0
+Nigeria,2009,Oil,0.0
+Nigeria,2010,Oil,0.0
+Nigeria,2011,Oil,0.0
+Nigeria,2012,Oil,0.0
+Nigeria,2013,Oil,0.0
+Nigeria,2014,Oil,0.0
+Nigeria,2015,Oil,0.0
+Nigeria,2016,Oil,0.0
+Nigeria,2017,Oil,0.0
+Nigeria,2018,Oil,0.0
+Nigeria,2019,Oil,0.0
+Nigeria,2020,Oil,0.0
+Nigeria,2021,Oil,0.0
+Nigeria,2022,Oil,0.0
+Nigeria,2023,Oil,0.0
+Nigeria,2024,Oil,0.0
+Nigeria,2025,Oil,0.0
+Senegal,2000,Oil,1.44
+Senegal,2001,Oil,1.73
+Senegal,2002,Oil,1.81
+Senegal,2003,Oil,1.9
+Senegal,2004,Oil,2.0
+Senegal,2005,Oil,2.28
+Senegal,2006,Oil,2.31
+Senegal,2007,Oil,2.53
+Senegal,2008,Oil,2.64
+Senegal,2009,Oil,2.71
+Senegal,2010,Oil,2.83
+Senegal,2011,Oil,2.9
+Senegal,2012,Oil,3.14
+Senegal,2013,Oil,3.29
+Senegal,2014,Oil,3.65
+Senegal,2015,Oil,3.76
+Senegal,2016,Oil,3.88
+Senegal,2017,Oil,3.82
+Senegal,2018,Oil,3.71
+Senegal,2019,Oil,4.22
+Senegal,2020,Oil,4.84
+Senegal,2021,Oil,4.89
+Senegal,2022,Oil,5.26
+Senegal,2023,Oil,6.7
+Senegal,2024,Oil,6.0
+Sierra Leone,2000,Oil,0.08
+Sierra Leone,2001,Oil,0.12
+Sierra Leone,2002,Oil,0.14
+Sierra Leone,2003,Oil,0.13
+Sierra Leone,2004,Oil,0.1
+Sierra Leone,2005,Oil,0.06
+Sierra Leone,2006,Oil,0.05
+Sierra Leone,2007,Oil,0.04
+Sierra Leone,2008,Oil,0.04
+Sierra Leone,2009,Oil,0.04
+Sierra Leone,2010,Oil,0.02
+Sierra Leone,2011,Oil,0.02
+Sierra Leone,2012,Oil,0.06
+Sierra Leone,2013,Oil,0.06
+Sierra Leone,2014,Oil,0.03
+Sierra Leone,2015,Oil,0.04
+Sierra Leone,2016,Oil,0.08
+Sierra Leone,2017,Oil,0.09
+Sierra Leone,2018,Oil,0.09
+Sierra Leone,2019,Oil,0.01
+Sierra Leone,2020,Oil,0.01
+Sierra Leone,2021,Oil,0.01
+Sierra Leone,2022,Oil,0.01
+Sierra Leone,2023,Oil,0.01
+Sierra Leone,2024,Oil,0.01
+Togo,2000,Oil,0.08
+Togo,2001,Oil,0.08
+Togo,2002,Oil,0.07
+Togo,2003,Oil,0.06
+Togo,2004,Oil,0.11
+Togo,2005,Oil,0.12
+Togo,2006,Oil,0.13
+Togo,2007,Oil,0.09
+Togo,2008,Oil,0.04
+Togo,2009,Oil,0.04
+Togo,2010,Oil,0.13
+Togo,2011,Oil,0.08
+Togo,2012,Oil,0.15
+Togo,2013,Oil,0.21
+Togo,2014,Oil,0.18
+Togo,2015,Oil,0.2
+Togo,2016,Oil,0.71
+Togo,2017,Oil,0.47
+Togo,2018,Oil,0.18
+Togo,2019,Oil,0.02
+Togo,2020,Oil,0.06
+Togo,2021,Oil,0.07
+Togo,2022,Oil,0.07
+Togo,2023,Oil,0.0
+Togo,2024,Oil,0.0
+Benin,2000,Nuclear,0.0
+Benin,2001,Nuclear,0.0
+Benin,2002,Nuclear,0.0
+Benin,2003,Nuclear,0.0
+Benin,2004,Nuclear,0.0
+Benin,2005,Nuclear,0.0
+Benin,2006,Nuclear,0.0
+Benin,2007,Nuclear,0.0
+Benin,2008,Nuclear,0.0
+Benin,2009,Nuclear,0.0
+Benin,2010,Nuclear,0.0
+Benin,2011,Nuclear,0.0
+Benin,2012,Nuclear,0.0
+Benin,2013,Nuclear,0.0
+Benin,2014,Nuclear,0.0
+Benin,2015,Nuclear,0.0
+Benin,2016,Nuclear,0.0
+Benin,2017,Nuclear,0.0
+Benin,2018,Nuclear,0.0
+Benin,2019,Nuclear,0.0
+Benin,2020,Nuclear,0.0
+Benin,2021,Nuclear,0.0
+Benin,2022,Nuclear,0.0
+Benin,2023,Nuclear,0.0
+Benin,2024,Nuclear,0.0
+Burkina Faso,2000,Nuclear,0.0
+Burkina Faso,2001,Nuclear,0.0
+Burkina Faso,2002,Nuclear,0.0
+Burkina Faso,2003,Nuclear,0.0
+Burkina Faso,2004,Nuclear,0.0
+Burkina Faso,2005,Nuclear,0.0
+Burkina Faso,2006,Nuclear,0.0
+Burkina Faso,2007,Nuclear,0.0
+Burkina Faso,2008,Nuclear,0.0
+Burkina Faso,2009,Nuclear,0.0
+Burkina Faso,2010,Nuclear,0.0
+Burkina Faso,2011,Nuclear,0.0
+Burkina Faso,2012,Nuclear,0.0
+Burkina Faso,2013,Nuclear,0.0
+Burkina Faso,2014,Nuclear,0.0
+Burkina Faso,2015,Nuclear,0.0
+Burkina Faso,2016,Nuclear,0.0
+Burkina Faso,2017,Nuclear,0.0
+Burkina Faso,2018,Nuclear,0.0
+Burkina Faso,2019,Nuclear,0.0
+Burkina Faso,2020,Nuclear,0.0
+Burkina Faso,2021,Nuclear,0.0
+Burkina Faso,2022,Nuclear,0.0
+Burkina Faso,2023,Nuclear,0.0
+Burkina Faso,2024,Nuclear,0.0
+Cape Verde,2000,Nuclear,0.0
+Cape Verde,2001,Nuclear,0.0
+Cape Verde,2002,Nuclear,0.0
+Cape Verde,2003,Nuclear,0.0
+Cape Verde,2004,Nuclear,0.0
+Cape Verde,2005,Nuclear,0.0
+Cape Verde,2006,Nuclear,0.0
+Cape Verde,2007,Nuclear,0.0
+Cape Verde,2008,Nuclear,0.0
+Cape Verde,2009,Nuclear,0.0
+Cape Verde,2010,Nuclear,0.0
+Cape Verde,2011,Nuclear,0.0
+Cape Verde,2012,Nuclear,0.0
+Cape Verde,2013,Nuclear,0.0
+Cape Verde,2014,Nuclear,0.0
+Cape Verde,2015,Nuclear,0.0
+Cape Verde,2016,Nuclear,0.0
+Cape Verde,2017,Nuclear,0.0
+Cape Verde,2018,Nuclear,0.0
+Cape Verde,2019,Nuclear,0.0
+Cape Verde,2020,Nuclear,0.0
+Cape Verde,2021,Nuclear,0.0
+Cape Verde,2022,Nuclear,0.0
+Cape Verde,2023,Nuclear,0.0
+Cape Verde,2024,Nuclear,0.0
+Cote d'Ivoire,2000,Nuclear,0.0
+Cote d'Ivoire,2001,Nuclear,0.0
+Cote d'Ivoire,2002,Nuclear,0.0
+Cote d'Ivoire,2003,Nuclear,0.0
+Cote d'Ivoire,2004,Nuclear,0.0
+Cote d'Ivoire,2005,Nuclear,0.0
+Cote d'Ivoire,2006,Nuclear,0.0
+Cote d'Ivoire,2007,Nuclear,0.0
+Cote d'Ivoire,2008,Nuclear,0.0
+Cote d'Ivoire,2009,Nuclear,0.0
+Cote d'Ivoire,2010,Nuclear,0.0
+Cote d'Ivoire,2011,Nuclear,0.0
+Cote d'Ivoire,2012,Nuclear,0.0
+Cote d'Ivoire,2013,Nuclear,0.0
+Cote d'Ivoire,2014,Nuclear,0.0
+Cote d'Ivoire,2015,Nuclear,0.0
+Cote d'Ivoire,2016,Nuclear,0.0
+Cote d'Ivoire,2017,Nuclear,0.0
+Cote d'Ivoire,2018,Nuclear,0.0
+Cote d'Ivoire,2019,Nuclear,0.0
+Cote d'Ivoire,2020,Nuclear,0.0
+Cote d'Ivoire,2021,Nuclear,0.0
+Cote d'Ivoire,2022,Nuclear,0.0
+Cote d'Ivoire,2023,Nuclear,0.0
+Cote d'Ivoire,2024,Nuclear,0.0
+Gambia,2000,Nuclear,0.0
+Gambia,2001,Nuclear,0.0
+Gambia,2002,Nuclear,0.0
+Gambia,2003,Nuclear,0.0
+Gambia,2004,Nuclear,0.0
+Gambia,2005,Nuclear,0.0
+Gambia,2006,Nuclear,0.0
+Gambia,2007,Nuclear,0.0
+Gambia,2008,Nuclear,0.0
+Gambia,2009,Nuclear,0.0
+Gambia,2010,Nuclear,0.0
+Gambia,2011,Nuclear,0.0
+Gambia,2012,Nuclear,0.0
+Gambia,2013,Nuclear,0.0
+Gambia,2014,Nuclear,0.0
+Gambia,2015,Nuclear,0.0
+Gambia,2016,Nuclear,0.0
+Gambia,2017,Nuclear,0.0
+Gambia,2018,Nuclear,0.0
+Gambia,2019,Nuclear,0.0
+Gambia,2020,Nuclear,0.0
+Gambia,2021,Nuclear,0.0
+Gambia,2022,Nuclear,0.0
+Gambia,2023,Nuclear,0.0
+Gambia,2024,Nuclear,0.0
+Ghana,2000,Nuclear,0.0
+Ghana,2001,Nuclear,0.0
+Ghana,2002,Nuclear,0.0
+Ghana,2003,Nuclear,0.0
+Ghana,2004,Nuclear,0.0
+Ghana,2005,Nuclear,0.0
+Ghana,2006,Nuclear,0.0
+Ghana,2007,Nuclear,0.0
+Ghana,2008,Nuclear,0.0
+Ghana,2009,Nuclear,0.0
+Ghana,2010,Nuclear,0.0
+Ghana,2011,Nuclear,0.0
+Ghana,2012,Nuclear,0.0
+Ghana,2013,Nuclear,0.0
+Ghana,2014,Nuclear,0.0
+Ghana,2015,Nuclear,0.0
+Ghana,2016,Nuclear,0.0
+Ghana,2017,Nuclear,0.0
+Ghana,2018,Nuclear,0.0
+Ghana,2019,Nuclear,0.0
+Ghana,2020,Nuclear,0.0
+Ghana,2021,Nuclear,0.0
+Ghana,2022,Nuclear,0.0
+Ghana,2023,Nuclear,0.0
+Ghana,2024,Nuclear,0.0
+Guinea,2000,Nuclear,0.0
+Guinea,2001,Nuclear,0.0
+Guinea,2002,Nuclear,0.0
+Guinea,2003,Nuclear,0.0
+Guinea,2004,Nuclear,0.0
+Guinea,2005,Nuclear,0.0
+Guinea,2006,Nuclear,0.0
+Guinea,2007,Nuclear,0.0
+Guinea,2008,Nuclear,0.0
+Guinea,2009,Nuclear,0.0
+Guinea,2010,Nuclear,0.0
+Guinea,2011,Nuclear,0.0
+Guinea,2012,Nuclear,0.0
+Guinea,2013,Nuclear,0.0
+Guinea,2014,Nuclear,0.0
+Guinea,2015,Nuclear,0.0
+Guinea,2016,Nuclear,0.0
+Guinea,2017,Nuclear,0.0
+Guinea,2018,Nuclear,0.0
+Guinea,2019,Nuclear,0.0
+Guinea,2020,Nuclear,0.0
+Guinea,2021,Nuclear,0.0
+Guinea,2022,Nuclear,0.0
+Guinea,2023,Nuclear,0.0
+Guinea,2024,Nuclear,0.0
+Guinea-Bissau,2000,Nuclear,0.0
+Guinea-Bissau,2001,Nuclear,0.0
+Guinea-Bissau,2002,Nuclear,0.0
+Guinea-Bissau,2003,Nuclear,0.0
+Guinea-Bissau,2004,Nuclear,0.0
+Guinea-Bissau,2005,Nuclear,0.0
+Guinea-Bissau,2006,Nuclear,0.0
+Guinea-Bissau,2007,Nuclear,0.0
+Guinea-Bissau,2008,Nuclear,0.0
+Guinea-Bissau,2009,Nuclear,0.0
+Guinea-Bissau,2010,Nuclear,0.0
+Guinea-Bissau,2011,Nuclear,0.0
+Guinea-Bissau,2012,Nuclear,0.0
+Guinea-Bissau,2013,Nuclear,0.0
+Guinea-Bissau,2014,Nuclear,0.0
+Guinea-Bissau,2015,Nuclear,0.0
+Guinea-Bissau,2016,Nuclear,0.0
+Guinea-Bissau,2017,Nuclear,0.0
+Guinea-Bissau,2018,Nuclear,0.0
+Guinea-Bissau,2019,Nuclear,0.0
+Guinea-Bissau,2020,Nuclear,0.0
+Guinea-Bissau,2021,Nuclear,0.0
+Guinea-Bissau,2022,Nuclear,0.0
+Guinea-Bissau,2023,Nuclear,0.0
+Guinea-Bissau,2024,Nuclear,0.0
+Liberia,2000,Nuclear,0.0
+Liberia,2001,Nuclear,0.0
+Liberia,2002,Nuclear,0.0
+Liberia,2003,Nuclear,0.0
+Liberia,2004,Nuclear,0.0
+Liberia,2005,Nuclear,0.0
+Liberia,2006,Nuclear,0.0
+Liberia,2007,Nuclear,0.0
+Liberia,2008,Nuclear,0.0
+Liberia,2009,Nuclear,0.0
+Liberia,2010,Nuclear,0.0
+Liberia,2011,Nuclear,0.0
+Liberia,2012,Nuclear,0.0
+Liberia,2013,Nuclear,0.0
+Liberia,2014,Nuclear,0.0
+Liberia,2015,Nuclear,0.0
+Liberia,2016,Nuclear,0.0
+Liberia,2017,Nuclear,0.0
+Liberia,2018,Nuclear,0.0
+Liberia,2019,Nuclear,0.0
+Liberia,2020,Nuclear,0.0
+Liberia,2021,Nuclear,0.0
+Liberia,2022,Nuclear,0.0
+Liberia,2023,Nuclear,0.0
+Liberia,2024,Nuclear,0.0
+Mali,2000,Nuclear,0.0
+Mali,2001,Nuclear,0.0
+Mali,2002,Nuclear,0.0
+Mali,2003,Nuclear,0.0
+Mali,2004,Nuclear,0.0
+Mali,2005,Nuclear,0.0
+Mali,2006,Nuclear,0.0
+Mali,2007,Nuclear,0.0
+Mali,2008,Nuclear,0.0
+Mali,2009,Nuclear,0.0
+Mali,2010,Nuclear,0.0
+Mali,2011,Nuclear,0.0
+Mali,2012,Nuclear,0.0
+Mali,2013,Nuclear,0.0
+Mali,2014,Nuclear,0.0
+Mali,2015,Nuclear,0.0
+Mali,2016,Nuclear,0.0
+Mali,2017,Nuclear,0.0
+Mali,2018,Nuclear,0.0
+Mali,2019,Nuclear,0.0
+Mali,2020,Nuclear,0.0
+Mali,2021,Nuclear,0.0
+Mali,2022,Nuclear,0.0
+Mali,2023,Nuclear,0.0
+Mali,2024,Nuclear,0.0
+Niger,2000,Nuclear,0.0
+Niger,2001,Nuclear,0.0
+Niger,2002,Nuclear,0.0
+Niger,2003,Nuclear,0.0
+Niger,2004,Nuclear,0.0
+Niger,2005,Nuclear,0.0
+Niger,2006,Nuclear,0.0
+Niger,2007,Nuclear,0.0
+Niger,2008,Nuclear,0.0
+Niger,2009,Nuclear,0.0
+Niger,2010,Nuclear,0.0
+Niger,2011,Nuclear,0.0
+Niger,2012,Nuclear,0.0
+Niger,2013,Nuclear,0.0
+Niger,2014,Nuclear,0.0
+Niger,2015,Nuclear,0.0
+Niger,2016,Nuclear,0.0
+Niger,2017,Nuclear,0.0
+Niger,2018,Nuclear,0.0
+Niger,2019,Nuclear,0.0
+Niger,2020,Nuclear,0.0
+Niger,2021,Nuclear,0.0
+Niger,2022,Nuclear,0.0
+Niger,2023,Nuclear,0.0
+Niger,2024,Nuclear,0.0
+Nigeria,2000,Nuclear,0.0
+Nigeria,2001,Nuclear,0.0
+Nigeria,2002,Nuclear,0.0
+Nigeria,2003,Nuclear,0.0
+Nigeria,2004,Nuclear,0.0
+Nigeria,2005,Nuclear,0.0
+Nigeria,2006,Nuclear,0.0
+Nigeria,2007,Nuclear,0.0
+Nigeria,2008,Nuclear,0.0
+Nigeria,2009,Nuclear,0.0
+Nigeria,2010,Nuclear,0.0
+Nigeria,2011,Nuclear,0.0
+Nigeria,2012,Nuclear,0.0
+Nigeria,2013,Nuclear,0.0
+Nigeria,2014,Nuclear,0.0
+Nigeria,2015,Nuclear,0.0
+Nigeria,2016,Nuclear,0.0
+Nigeria,2017,Nuclear,0.0
+Nigeria,2018,Nuclear,0.0
+Nigeria,2019,Nuclear,0.0
+Nigeria,2020,Nuclear,0.0
+Nigeria,2021,Nuclear,0.0
+Nigeria,2022,Nuclear,0.0
+Nigeria,2023,Nuclear,0.0
+Nigeria,2024,Nuclear,0.0
+Nigeria,2025,Nuclear,0.0
+Senegal,2000,Nuclear,0.0
+Senegal,2001,Nuclear,0.0
+Senegal,2002,Nuclear,0.0
+Senegal,2003,Nuclear,0.0
+Senegal,2004,Nuclear,0.0
+Senegal,2005,Nuclear,0.0
+Senegal,2006,Nuclear,0.0
+Senegal,2007,Nuclear,0.0
+Senegal,2008,Nuclear,0.0
+Senegal,2009,Nuclear,0.0
+Senegal,2010,Nuclear,0.0
+Senegal,2011,Nuclear,0.0
+Senegal,2012,Nuclear,0.0
+Senegal,2013,Nuclear,0.0
+Senegal,2014,Nuclear,0.0
+Senegal,2015,Nuclear,0.0
+Senegal,2016,Nuclear,0.0
+Senegal,2017,Nuclear,0.0
+Senegal,2018,Nuclear,0.0
+Senegal,2019,Nuclear,0.0
+Senegal,2020,Nuclear,0.0
+Senegal,2021,Nuclear,0.0
+Senegal,2022,Nuclear,0.0
+Senegal,2023,Nuclear,0.0
+Senegal,2024,Nuclear,0.0
+Sierra Leone,2000,Nuclear,0.0
+Sierra Leone,2001,Nuclear,0.0
+Sierra Leone,2002,Nuclear,0.0
+Sierra Leone,2003,Nuclear,0.0
+Sierra Leone,2004,Nuclear,0.0
+Sierra Leone,2005,Nuclear,0.0
+Sierra Leone,2006,Nuclear,0.0
+Sierra Leone,2007,Nuclear,0.0
+Sierra Leone,2008,Nuclear,0.0
+Sierra Leone,2009,Nuclear,0.0
+Sierra Leone,2010,Nuclear,0.0
+Sierra Leone,2011,Nuclear,0.0
+Sierra Leone,2012,Nuclear,0.0
+Sierra Leone,2013,Nuclear,0.0
+Sierra Leone,2014,Nuclear,0.0
+Sierra Leone,2015,Nuclear,0.0
+Sierra Leone,2016,Nuclear,0.0
+Sierra Leone,2017,Nuclear,0.0
+Sierra Leone,2018,Nuclear,0.0
+Sierra Leone,2019,Nuclear,0.0
+Sierra Leone,2020,Nuclear,0.0
+Sierra Leone,2021,Nuclear,0.0
+Sierra Leone,2022,Nuclear,0.0
+Sierra Leone,2023,Nuclear,0.0
+Sierra Leone,2024,Nuclear,0.0
+Togo,2000,Nuclear,0.0
+Togo,2001,Nuclear,0.0
+Togo,2002,Nuclear,0.0
+Togo,2003,Nuclear,0.0
+Togo,2004,Nuclear,0.0
+Togo,2005,Nuclear,0.0
+Togo,2006,Nuclear,0.0
+Togo,2007,Nuclear,0.0
+Togo,2008,Nuclear,0.0
+Togo,2009,Nuclear,0.0
+Togo,2010,Nuclear,0.0
+Togo,2011,Nuclear,0.0
+Togo,2012,Nuclear,0.0
+Togo,2013,Nuclear,0.0
+Togo,2014,Nuclear,0.0
+Togo,2015,Nuclear,0.0
+Togo,2016,Nuclear,0.0
+Togo,2017,Nuclear,0.0
+Togo,2018,Nuclear,0.0
+Togo,2019,Nuclear,0.0
+Togo,2020,Nuclear,0.0
+Togo,2021,Nuclear,0.0
+Togo,2022,Nuclear,0.0
+Togo,2023,Nuclear,0.0
+Togo,2024,Nuclear,0.0
+Benin,2000,Hydro,0.0
+Benin,2001,Hydro,0.0
+Benin,2002,Hydro,0.0
+Benin,2003,Hydro,0.0
+Benin,2004,Hydro,0.0
+Benin,2005,Hydro,0.0
+Benin,2006,Hydro,0.0
+Benin,2007,Hydro,0.0
+Benin,2008,Hydro,0.0
+Benin,2009,Hydro,0.0
+Benin,2010,Hydro,0.0
+Benin,2011,Hydro,0.0
+Benin,2012,Hydro,0.0
+Benin,2013,Hydro,0.0
+Benin,2014,Hydro,0.0
+Benin,2015,Hydro,0.0
+Benin,2016,Hydro,0.0
+Benin,2017,Hydro,0.0
+Benin,2018,Hydro,0.0
+Benin,2019,Hydro,0.0
+Benin,2020,Hydro,0.0
+Benin,2021,Hydro,0.0
+Benin,2022,Hydro,0.0
+Benin,2023,Hydro,0.0
+Benin,2024,Hydro,0.0
+Burkina Faso,2000,Hydro,0.1
+Burkina Faso,2001,Hydro,0.05
+Burkina Faso,2002,Hydro,0.06
+Burkina Faso,2003,Hydro,0.1
+Burkina Faso,2004,Hydro,0.1
+Burkina Faso,2005,Hydro,0.1
+Burkina Faso,2006,Hydro,0.08
+Burkina Faso,2007,Hydro,0.11
+Burkina Faso,2008,Hydro,0.13
+Burkina Faso,2009,Hydro,0.13
+Burkina Faso,2010,Hydro,0.12
+Burkina Faso,2011,Hydro,0.08
+Burkina Faso,2012,Hydro,0.1
+Burkina Faso,2013,Hydro,0.11
+Burkina Faso,2014,Hydro,0.09
+Burkina Faso,2015,Hydro,0.09
+Burkina Faso,2016,Hydro,0.14
+Burkina Faso,2017,Hydro,0.13
+Burkina Faso,2018,Hydro,0.13
+Burkina Faso,2019,Hydro,0.11
+Burkina Faso,2020,Hydro,0.11
+Burkina Faso,2021,Hydro,0.13
+Burkina Faso,2022,Hydro,0.08
+Burkina Faso,2023,Hydro,0.09
+Burkina Faso,2024,Hydro,0.09
+Cape Verde,2000,Hydro,0.0
+Cape Verde,2001,Hydro,0.0
+Cape Verde,2002,Hydro,0.0
+Cape Verde,2003,Hydro,0.0
+Cape Verde,2004,Hydro,0.0
+Cape Verde,2005,Hydro,0.0
+Cape Verde,2006,Hydro,0.0
+Cape Verde,2007,Hydro,0.0
+Cape Verde,2008,Hydro,0.0
+Cape Verde,2009,Hydro,0.0
+Cape Verde,2010,Hydro,0.0
+Cape Verde,2011,Hydro,0.0
+Cape Verde,2012,Hydro,0.0
+Cape Verde,2013,Hydro,0.0
+Cape Verde,2014,Hydro,0.0
+Cape Verde,2015,Hydro,0.0
+Cape Verde,2016,Hydro,0.0
+Cape Verde,2017,Hydro,0.0
+Cape Verde,2018,Hydro,0.0
+Cape Verde,2019,Hydro,0.0
+Cape Verde,2020,Hydro,0.0
+Cape Verde,2021,Hydro,0.0
+Cape Verde,2022,Hydro,0.0
+Cape Verde,2023,Hydro,0.0
+Cape Verde,2024,Hydro,0.0
+Cote d'Ivoire,2000,Hydro,1.75
+Cote d'Ivoire,2001,Hydro,1.78
+Cote d'Ivoire,2002,Hydro,1.71
+Cote d'Ivoire,2003,Hydro,1.81
+Cote d'Ivoire,2004,Hydro,1.73
+Cote d'Ivoire,2005,Hydro,1.42
+Cote d'Ivoire,2006,Hydro,1.5
+Cote d'Ivoire,2007,Hydro,1.78
+Cote d'Ivoire,2008,Hydro,1.88
+Cote d'Ivoire,2009,Hydro,2.11
+Cote d'Ivoire,2010,Hydro,1.6
+Cote d'Ivoire,2011,Hydro,1.76
+Cote d'Ivoire,2012,Hydro,1.77
+Cote d'Ivoire,2013,Hydro,1.59
+Cote d'Ivoire,2014,Hydro,1.89
+Cote d'Ivoire,2015,Hydro,1.34
+Cote d'Ivoire,2016,Hydro,1.51
+Cote d'Ivoire,2017,Hydro,2.03
+Cote d'Ivoire,2018,Hydro,2.93
+Cote d'Ivoire,2019,Hydro,3.45
+Cote d'Ivoire,2020,Hydro,3.35
+Cote d'Ivoire,2021,Hydro,2.61
+Cote d'Ivoire,2022,Hydro,3.35
+Cote d'Ivoire,2023,Hydro,3.2
+Cote d'Ivoire,2024,Hydro,3.0
+Gambia,2000,Hydro,0.0
+Gambia,2001,Hydro,0.0
+Gambia,2002,Hydro,0.0
+Gambia,2003,Hydro,0.0
+Gambia,2004,Hydro,0.0
+Gambia,2005,Hydro,0.0
+Gambia,2006,Hydro,0.0
+Gambia,2007,Hydro,0.0
+Gambia,2008,Hydro,0.0
+Gambia,2009,Hydro,0.0
+Gambia,2010,Hydro,0.0
+Gambia,2011,Hydro,0.0
+Gambia,2012,Hydro,0.0
+Gambia,2013,Hydro,0.0
+Gambia,2014,Hydro,0.0
+Gambia,2015,Hydro,0.0
+Gambia,2016,Hydro,0.0
+Gambia,2017,Hydro,0.0
+Gambia,2018,Hydro,0.0
+Gambia,2019,Hydro,0.0
+Gambia,2020,Hydro,0.0
+Gambia,2021,Hydro,0.0
+Gambia,2022,Hydro,0.0
+Gambia,2023,Hydro,0.0
+Gambia,2024,Hydro,0.0
+Ghana,2000,Hydro,6.54
+Ghana,2001,Hydro,6.54
+Ghana,2002,Hydro,4.99
+Ghana,2003,Hydro,3.85
+Ghana,2004,Hydro,5.23
+Ghana,2005,Hydro,5.57
+Ghana,2006,Hydro,5.56
+Ghana,2007,Hydro,3.69
+Ghana,2008,Hydro,6.13
+Ghana,2009,Hydro,6.81
+Ghana,2010,Hydro,6.93
+Ghana,2011,Hydro,7.49
+Ghana,2012,Hydro,7.99
+Ghana,2013,Hydro,8.15
+Ghana,2014,Hydro,8.3
+Ghana,2015,Hydro,5.79
+Ghana,2016,Hydro,5.51
+Ghana,2017,Hydro,5.62
+Ghana,2018,Hydro,6.02
+Ghana,2019,Hydro,7.25
+Ghana,2020,Hydro,7.29
+Ghana,2021,Hydro,7.53
+Ghana,2022,Hydro,8.19
+Ghana,2023,Hydro,9.19
+Ghana,2024,Hydro,8.6
+Guinea,2000,Hydro,0.41
+Guinea,2001,Hydro,0.55
+Guinea,2002,Hydro,0.59
+Guinea,2003,Hydro,0.4
+Guinea,2004,Hydro,0.55
+Guinea,2005,Hydro,0.49
+Guinea,2006,Hydro,0.46
+Guinea,2007,Hydro,0.53
+Guinea,2008,Hydro,0.52
+Guinea,2009,Hydro,0.52
+Guinea,2010,Hydro,0.48
+Guinea,2011,Hydro,0.41
+Guinea,2012,Hydro,0.49
+Guinea,2013,Hydro,0.48
+Guinea,2014,Hydro,0.42
+Guinea,2015,Hydro,0.88
+Guinea,2016,Hydro,1.08
+Guinea,2017,Hydro,1.21
+Guinea,2018,Hydro,1.19
+Guinea,2019,Hydro,1.29
+Guinea,2020,Hydro,1.49
+Guinea,2021,Hydro,2.64
+Guinea,2022,Hydro,2.95
+Guinea,2023,Hydro,2.95
+Guinea,2024,Hydro,3.0
+Guinea-Bissau,2000,Hydro,0.0
+Guinea-Bissau,2001,Hydro,0.0
+Guinea-Bissau,2002,Hydro,0.0
+Guinea-Bissau,2003,Hydro,0.0
+Guinea-Bissau,2004,Hydro,0.0
+Guinea-Bissau,2005,Hydro,0.0
+Guinea-Bissau,2006,Hydro,0.0
+Guinea-Bissau,2007,Hydro,0.0
+Guinea-Bissau,2008,Hydro,0.0
+Guinea-Bissau,2009,Hydro,0.0
+Guinea-Bissau,2010,Hydro,0.0
+Guinea-Bissau,2011,Hydro,0.0
+Guinea-Bissau,2012,Hydro,0.0
+Guinea-Bissau,2013,Hydro,0.0
+Guinea-Bissau,2014,Hydro,0.0
+Guinea-Bissau,2015,Hydro,0.0
+Guinea-Bissau,2016,Hydro,0.0
+Guinea-Bissau,2017,Hydro,0.0
+Guinea-Bissau,2018,Hydro,0.0
+Guinea-Bissau,2019,Hydro,0.0
+Guinea-Bissau,2020,Hydro,0.0
+Guinea-Bissau,2021,Hydro,0.0
+Guinea-Bissau,2022,Hydro,0.0
+Guinea-Bissau,2023,Hydro,0.0
+Guinea-Bissau,2024,Hydro,0.0
+Liberia,2000,Hydro,0.0
+Liberia,2001,Hydro,0.0
+Liberia,2002,Hydro,0.0
+Liberia,2003,Hydro,0.0
+Liberia,2004,Hydro,0.0
+Liberia,2005,Hydro,0.0
+Liberia,2006,Hydro,0.0
+Liberia,2007,Hydro,0.0
+Liberia,2008,Hydro,0.0
+Liberia,2009,Hydro,0.0
+Liberia,2010,Hydro,0.0
+Liberia,2011,Hydro,0.0
+Liberia,2012,Hydro,0.0
+Liberia,2013,Hydro,0.0
+Liberia,2014,Hydro,0.0
+Liberia,2015,Hydro,0.0
+Liberia,2016,Hydro,0.0
+Liberia,2017,Hydro,0.0
+Liberia,2018,Hydro,0.13
+Liberia,2019,Hydro,0.13
+Liberia,2020,Hydro,0.13
+Liberia,2021,Hydro,0.13
+Liberia,2022,Hydro,0.13
+Liberia,2023,Hydro,0.35
+Liberia,2024,Hydro,0.3
+Mali,2000,Hydro,0.23
+Mali,2001,Hydro,0.23
+Mali,2002,Hydro,0.24
+Mali,2003,Hydro,0.23
+Mali,2004,Hydro,0.25
+Mali,2005,Hydro,0.45
+Mali,2006,Hydro,0.48
+Mali,2007,Hydro,0.47
+Mali,2008,Hydro,0.57
+Mali,2009,Hydro,0.67
+Mali,2010,Hydro,1.1
+Mali,2011,Hydro,1.15
+Mali,2012,Hydro,1.24
+Mali,2013,Hydro,1.11
+Mali,2014,Hydro,1.38
+Mali,2015,Hydro,1.12
+Mali,2016,Hydro,1.48
+Mali,2017,Hydro,1.48
+Mali,2018,Hydro,1.36
+Mali,2019,Hydro,1.37
+Mali,2020,Hydro,1.44
+Mali,2021,Hydro,1.33
+Mali,2022,Hydro,1.64
+Mali,2023,Hydro,0.97
+Mali,2024,Hydro,0.92
+Niger,2000,Hydro,0.0
+Niger,2001,Hydro,0.0
+Niger,2002,Hydro,0.0
+Niger,2003,Hydro,0.0
+Niger,2004,Hydro,0.0
+Niger,2005,Hydro,0.0
+Niger,2006,Hydro,0.0
+Niger,2007,Hydro,0.0
+Niger,2008,Hydro,0.0
+Niger,2009,Hydro,0.0
+Niger,2010,Hydro,0.0
+Niger,2011,Hydro,0.0
+Niger,2012,Hydro,0.0
+Niger,2013,Hydro,0.0
+Niger,2014,Hydro,0.0
+Niger,2015,Hydro,0.0
+Niger,2016,Hydro,0.0
+Niger,2017,Hydro,0.0
+Niger,2018,Hydro,0.0
+Niger,2019,Hydro,0.0
+Niger,2020,Hydro,0.0
+Niger,2021,Hydro,0.0
+Niger,2022,Hydro,0.0
+Niger,2023,Hydro,0.0
+Niger,2024,Hydro,0.0
+Nigeria,2000,Hydro,5.63
+Nigeria,2001,Hydro,5.91
+Nigeria,2002,Hydro,8.23
+Nigeria,2003,Hydro,7.45
+Nigeria,2004,Hydro,8.11
+Nigeria,2005,Hydro,7.77
+Nigeria,2006,Hydro,6.26
+Nigeria,2007,Hydro,6.23
+Nigeria,2008,Hydro,5.72
+Nigeria,2009,Hydro,4.53
+Nigeria,2010,Hydro,6.37
+Nigeria,2011,Hydro,5.88
+Nigeria,2012,Hydro,5.66
+Nigeria,2013,Hydro,5.33
+Nigeria,2014,Hydro,5.35
+Nigeria,2015,Hydro,6.42
+Nigeria,2016,Hydro,8.15
+Nigeria,2017,Hydro,7.75
+Nigeria,2018,Hydro,7.7
+Nigeria,2019,Hydro,8.43
+Nigeria,2020,Hydro,7.69
+Nigeria,2021,Hydro,7.94
+Nigeria,2022,Hydro,9.23
+Nigeria,2023,Hydro,9.11
+Nigeria,2024,Hydro,9.2
+Nigeria,2025,Hydro,12.82
+Senegal,2000,Hydro,0.0
+Senegal,2001,Hydro,0.0
+Senegal,2002,Hydro,0.19
+Senegal,2003,Hydro,0.33
+Senegal,2004,Hydro,0.29
+Senegal,2005,Hydro,0.26
+Senegal,2006,Hydro,0.23
+Senegal,2007,Hydro,0.18
+Senegal,2008,Hydro,0.23
+Senegal,2009,Hydro,0.24
+Senegal,2010,Hydro,0.25
+Senegal,2011,Hydro,0.25
+Senegal,2012,Hydro,0.29
+Senegal,2013,Hydro,0.31
+Senegal,2014,Hydro,0.31
+Senegal,2015,Hydro,0.33
+Senegal,2016,Hydro,0.36
+Senegal,2017,Hydro,0.36
+Senegal,2018,Hydro,0.36
+Senegal,2019,Hydro,0.31
+Senegal,2020,Hydro,0.31
+Senegal,2021,Hydro,0.31
+Senegal,2022,Hydro,0.31
+Senegal,2023,Hydro,0.31
+Senegal,2024,Hydro,0.31
+Sierra Leone,2000,Hydro,0.01
+Sierra Leone,2001,Hydro,0.01
+Sierra Leone,2002,Hydro,0.02
+Sierra Leone,2003,Hydro,0.02
+Sierra Leone,2004,Hydro,0.02
+Sierra Leone,2005,Hydro,0.02
+Sierra Leone,2006,Hydro,0.0
+Sierra Leone,2007,Hydro,0.02
+Sierra Leone,2008,Hydro,0.02
+Sierra Leone,2009,Hydro,0.02
+Sierra Leone,2010,Hydro,0.12
+Sierra Leone,2011,Hydro,0.15
+Sierra Leone,2012,Hydro,0.12
+Sierra Leone,2013,Hydro,0.1
+Sierra Leone,2014,Hydro,0.12
+Sierra Leone,2015,Hydro,0.12
+Sierra Leone,2016,Hydro,0.13
+Sierra Leone,2017,Hydro,0.13
+Sierra Leone,2018,Hydro,0.17
+Sierra Leone,2019,Hydro,0.18
+Sierra Leone,2020,Hydro,0.18
+Sierra Leone,2021,Hydro,0.18
+Sierra Leone,2022,Hydro,0.18
+Sierra Leone,2023,Hydro,0.18
+Sierra Leone,2024,Hydro,0.18
+Togo,2000,Hydro,0.1
+Togo,2001,Hydro,0.05
+Togo,2002,Hydro,0.09
+Togo,2003,Hydro,0.12
+Togo,2004,Hydro,0.08
+Togo,2005,Hydro,0.07
+Togo,2006,Hydro,0.09
+Togo,2007,Hydro,0.09
+Togo,2008,Hydro,0.09
+Togo,2009,Hydro,0.11
+Togo,2010,Hydro,0.09
+Togo,2011,Hydro,0.1
+Togo,2012,Hydro,0.09
+Togo,2013,Hydro,0.04
+Togo,2014,Hydro,0.12
+Togo,2015,Hydro,0.06
+Togo,2016,Hydro,0.2
+Togo,2017,Hydro,0.21
+Togo,2018,Hydro,0.2
+Togo,2019,Hydro,0.12
+Togo,2020,Hydro,0.08
+Togo,2021,Hydro,0.09
+Togo,2022,Hydro,0.08
+Togo,2023,Hydro,0.08
+Togo,2024,Hydro,0.08
+Benin,2000,Solar,0.0
+Benin,2001,Solar,0.0
+Benin,2002,Solar,0.0
+Benin,2003,Solar,0.0
+Benin,2004,Solar,0.0
+Benin,2005,Solar,0.0
+Benin,2006,Solar,0.0
+Benin,2007,Solar,0.0
+Benin,2008,Solar,0.0
+Benin,2009,Solar,0.0
+Benin,2010,Solar,0.0
+Benin,2011,Solar,0.0
+Benin,2012,Solar,0.0
+Benin,2013,Solar,0.0
+Benin,2014,Solar,0.0
+Benin,2015,Solar,0.0
+Benin,2016,Solar,0.0
+Benin,2017,Solar,0.0
+Benin,2018,Solar,0.0
+Benin,2019,Solar,0.01
+Benin,2020,Solar,0.01
+Benin,2021,Solar,0.02
+Benin,2022,Solar,0.02
+Benin,2023,Solar,0.03
+Benin,2024,Solar,0.04
+Burkina Faso,2000,Solar,0.0
+Burkina Faso,2001,Solar,0.0
+Burkina Faso,2002,Solar,0.0
+Burkina Faso,2003,Solar,0.0
+Burkina Faso,2004,Solar,0.0
+Burkina Faso,2005,Solar,0.0
+Burkina Faso,2006,Solar,0.0
+Burkina Faso,2007,Solar,0.0
+Burkina Faso,2008,Solar,0.0
+Burkina Faso,2009,Solar,0.0
+Burkina Faso,2010,Solar,0.01
+Burkina Faso,2011,Solar,0.01
+Burkina Faso,2012,Solar,0.01
+Burkina Faso,2013,Solar,0.01
+Burkina Faso,2014,Solar,0.01
+Burkina Faso,2015,Solar,0.01
+Burkina Faso,2016,Solar,0.02
+Burkina Faso,2017,Solar,0.03
+Burkina Faso,2018,Solar,0.09
+Burkina Faso,2019,Solar,0.09
+Burkina Faso,2020,Solar,0.09
+Burkina Faso,2021,Solar,0.09
+Burkina Faso,2022,Solar,0.09
+Burkina Faso,2023,Solar,0.09
+Burkina Faso,2024,Solar,0.11
+Cape Verde,2000,Solar,0.0
+Cape Verde,2001,Solar,0.0
+Cape Verde,2002,Solar,0.0
+Cape Verde,2003,Solar,0.0
+Cape Verde,2004,Solar,0.0
+Cape Verde,2005,Solar,0.0
+Cape Verde,2006,Solar,0.0
+Cape Verde,2007,Solar,0.0
+Cape Verde,2008,Solar,0.0
+Cape Verde,2009,Solar,0.0
+Cape Verde,2010,Solar,0.0
+Cape Verde,2011,Solar,0.01
+Cape Verde,2012,Solar,0.01
+Cape Verde,2013,Solar,0.01
+Cape Verde,2014,Solar,0.01
+Cape Verde,2015,Solar,0.01
+Cape Verde,2016,Solar,0.01
+Cape Verde,2017,Solar,0.01
+Cape Verde,2018,Solar,0.01
+Cape Verde,2019,Solar,0.01
+Cape Verde,2020,Solar,0.01
+Cape Verde,2021,Solar,0.01
+Cape Verde,2022,Solar,0.07
+Cape Verde,2023,Solar,0.07
+Cape Verde,2024,Solar,0.08
+Cote d'Ivoire,2000,Solar,0.0
+Cote d'Ivoire,2001,Solar,0.0
+Cote d'Ivoire,2002,Solar,0.0
+Cote d'Ivoire,2003,Solar,0.0
+Cote d'Ivoire,2004,Solar,0.0
+Cote d'Ivoire,2005,Solar,0.0
+Cote d'Ivoire,2006,Solar,0.0
+Cote d'Ivoire,2007,Solar,0.0
+Cote d'Ivoire,2008,Solar,0.0
+Cote d'Ivoire,2009,Solar,0.0
+Cote d'Ivoire,2010,Solar,0.0
+Cote d'Ivoire,2011,Solar,0.0
+Cote d'Ivoire,2012,Solar,0.0
+Cote d'Ivoire,2013,Solar,0.0
+Cote d'Ivoire,2014,Solar,0.0
+Cote d'Ivoire,2015,Solar,0.0
+Cote d'Ivoire,2016,Solar,0.0
+Cote d'Ivoire,2017,Solar,0.01
+Cote d'Ivoire,2018,Solar,0.01
+Cote d'Ivoire,2019,Solar,0.01
+Cote d'Ivoire,2020,Solar,0.02
+Cote d'Ivoire,2021,Solar,0.02
+Cote d'Ivoire,2022,Solar,0.02
+Cote d'Ivoire,2023,Solar,0.02
+Cote d'Ivoire,2024,Solar,0.02
+Gambia,2000,Solar,0.0
+Gambia,2001,Solar,0.0
+Gambia,2002,Solar,0.0
+Gambia,2003,Solar,0.0
+Gambia,2004,Solar,0.0
+Gambia,2005,Solar,0.0
+Gambia,2006,Solar,0.0
+Gambia,2007,Solar,0.0
+Gambia,2008,Solar,0.0
+Gambia,2009,Solar,0.0
+Gambia,2010,Solar,0.0
+Gambia,2011,Solar,0.0
+Gambia,2012,Solar,0.0
+Gambia,2013,Solar,0.0
+Gambia,2014,Solar,0.0
+Gambia,2015,Solar,0.0
+Gambia,2016,Solar,0.0
+Gambia,2017,Solar,0.0
+Gambia,2018,Solar,0.0
+Gambia,2019,Solar,0.0
+Gambia,2020,Solar,0.0
+Gambia,2021,Solar,0.0
+Gambia,2022,Solar,0.0
+Gambia,2023,Solar,0.0
+Gambia,2024,Solar,0.0
+Ghana,2000,Solar,0.0
+Ghana,2001,Solar,0.0
+Ghana,2002,Solar,0.0
+Ghana,2003,Solar,0.0
+Ghana,2004,Solar,0.0
+Ghana,2005,Solar,0.0
+Ghana,2006,Solar,0.0
+Ghana,2007,Solar,0.0
+Ghana,2008,Solar,0.0
+Ghana,2009,Solar,0.0
+Ghana,2010,Solar,0.0
+Ghana,2011,Solar,0.0
+Ghana,2012,Solar,0.0
+Ghana,2013,Solar,0.0
+Ghana,2014,Solar,0.0
+Ghana,2015,Solar,0.0
+Ghana,2016,Solar,0.03
+Ghana,2017,Solar,0.03
+Ghana,2018,Solar,0.03
+Ghana,2019,Solar,0.05
+Ghana,2020,Solar,0.06
+Ghana,2021,Solar,0.13
+Ghana,2022,Solar,0.16
+Ghana,2023,Solar,0.15
+Ghana,2024,Solar,0.17
+Guinea,2000,Solar,0.0
+Guinea,2001,Solar,0.0
+Guinea,2002,Solar,0.0
+Guinea,2003,Solar,0.0
+Guinea,2004,Solar,0.0
+Guinea,2005,Solar,0.0
+Guinea,2006,Solar,0.0
+Guinea,2007,Solar,0.0
+Guinea,2008,Solar,0.0
+Guinea,2009,Solar,0.0
+Guinea,2010,Solar,0.0
+Guinea,2011,Solar,0.0
+Guinea,2012,Solar,0.0
+Guinea,2013,Solar,0.0
+Guinea,2014,Solar,0.0
+Guinea,2015,Solar,0.02
+Guinea,2016,Solar,0.02
+Guinea,2017,Solar,0.02
+Guinea,2018,Solar,0.02
+Guinea,2019,Solar,0.02
+Guinea,2020,Solar,0.02
+Guinea,2021,Solar,0.02
+Guinea,2022,Solar,0.03
+Guinea,2023,Solar,0.03
+Guinea,2024,Solar,0.03
+Guinea-Bissau,2000,Solar,0.0
+Guinea-Bissau,2001,Solar,0.0
+Guinea-Bissau,2002,Solar,0.0
+Guinea-Bissau,2003,Solar,0.0
+Guinea-Bissau,2004,Solar,0.0
+Guinea-Bissau,2005,Solar,0.0
+Guinea-Bissau,2006,Solar,0.0
+Guinea-Bissau,2007,Solar,0.0
+Guinea-Bissau,2008,Solar,0.0
+Guinea-Bissau,2009,Solar,0.0
+Guinea-Bissau,2010,Solar,0.0
+Guinea-Bissau,2011,Solar,0.0
+Guinea-Bissau,2012,Solar,0.0
+Guinea-Bissau,2013,Solar,0.0
+Guinea-Bissau,2014,Solar,0.0
+Guinea-Bissau,2015,Solar,0.0
+Guinea-Bissau,2016,Solar,0.0
+Guinea-Bissau,2017,Solar,0.0
+Guinea-Bissau,2018,Solar,0.0
+Guinea-Bissau,2019,Solar,0.0
+Guinea-Bissau,2020,Solar,0.0
+Guinea-Bissau,2021,Solar,0.0
+Guinea-Bissau,2022,Solar,0.0
+Guinea-Bissau,2023,Solar,0.0
+Guinea-Bissau,2024,Solar,0.0
+Liberia,2000,Solar,0.0
+Liberia,2001,Solar,0.0
+Liberia,2002,Solar,0.0
+Liberia,2003,Solar,0.0
+Liberia,2004,Solar,0.0
+Liberia,2005,Solar,0.0
+Liberia,2006,Solar,0.0
+Liberia,2007,Solar,0.0
+Liberia,2008,Solar,0.0
+Liberia,2009,Solar,0.0
+Liberia,2010,Solar,0.0
+Liberia,2011,Solar,0.0
+Liberia,2012,Solar,0.0
+Liberia,2013,Solar,0.0
+Liberia,2014,Solar,0.0
+Liberia,2015,Solar,0.0
+Liberia,2016,Solar,0.0
+Liberia,2017,Solar,0.0
+Liberia,2018,Solar,0.0
+Liberia,2019,Solar,0.0
+Liberia,2020,Solar,0.0
+Liberia,2021,Solar,0.0
+Liberia,2022,Solar,0.0
+Liberia,2023,Solar,0.0
+Liberia,2024,Solar,0.01
+Mali,2000,Solar,0.0
+Mali,2001,Solar,0.0
+Mali,2002,Solar,0.0
+Mali,2003,Solar,0.0
+Mali,2004,Solar,0.0
+Mali,2005,Solar,0.0
+Mali,2006,Solar,0.0
+Mali,2007,Solar,0.0
+Mali,2008,Solar,0.0
+Mali,2009,Solar,0.0
+Mali,2010,Solar,0.01
+Mali,2011,Solar,0.02
+Mali,2012,Solar,0.03
+Mali,2013,Solar,0.03
+Mali,2014,Solar,0.03
+Mali,2015,Solar,0.03
+Mali,2016,Solar,0.03
+Mali,2017,Solar,0.03
+Mali,2018,Solar,0.03
+Mali,2019,Solar,0.03
+Mali,2020,Solar,0.1
+Mali,2021,Solar,0.14
+Mali,2022,Solar,0.15
+Mali,2023,Solar,0.15
+Mali,2024,Solar,0.17
+Niger,2000,Solar,0.0
+Niger,2001,Solar,0.0
+Niger,2002,Solar,0.0
+Niger,2003,Solar,0.0
+Niger,2004,Solar,0.0
+Niger,2005,Solar,0.0
+Niger,2006,Solar,0.0
+Niger,2007,Solar,0.0
+Niger,2008,Solar,0.0
+Niger,2009,Solar,0.0
+Niger,2010,Solar,0.0
+Niger,2011,Solar,0.0
+Niger,2012,Solar,0.0
+Niger,2013,Solar,0.0
+Niger,2014,Solar,0.01
+Niger,2015,Solar,0.01
+Niger,2016,Solar,0.01
+Niger,2017,Solar,0.01
+Niger,2018,Solar,0.01
+Niger,2019,Solar,0.02
+Niger,2020,Solar,0.02
+Niger,2021,Solar,0.02
+Niger,2022,Solar,0.02
+Niger,2023,Solar,0.02
+Niger,2024,Solar,0.03
+Nigeria,2000,Solar,0.0
+Nigeria,2001,Solar,0.0
+Nigeria,2002,Solar,0.0
+Nigeria,2003,Solar,0.0
+Nigeria,2004,Solar,0.0
+Nigeria,2005,Solar,0.0
+Nigeria,2006,Solar,0.0
+Nigeria,2007,Solar,0.0
+Nigeria,2008,Solar,0.0
+Nigeria,2009,Solar,0.0
+Nigeria,2010,Solar,0.0
+Nigeria,2011,Solar,0.0
+Nigeria,2012,Solar,0.02
+Nigeria,2013,Solar,0.02
+Nigeria,2014,Solar,0.02
+Nigeria,2015,Solar,0.03
+Nigeria,2016,Solar,0.03
+Nigeria,2017,Solar,0.03
+Nigeria,2018,Solar,0.04
+Nigeria,2019,Solar,0.05
+Nigeria,2020,Solar,0.08
+Nigeria,2021,Solar,0.1
+Nigeria,2022,Solar,0.1
+Nigeria,2023,Solar,0.11
+Nigeria,2024,Solar,0.13
+Nigeria,2025,Solar,0.13
+Senegal,2000,Solar,0.0
+Senegal,2001,Solar,0.0
+Senegal,2002,Solar,0.0
+Senegal,2003,Solar,0.0
+Senegal,2004,Solar,0.0
+Senegal,2005,Solar,0.0
+Senegal,2006,Solar,0.0
+Senegal,2007,Solar,0.0
+Senegal,2008,Solar,0.0
+Senegal,2009,Solar,0.0
+Senegal,2010,Solar,0.0
+Senegal,2011,Solar,0.0
+Senegal,2012,Solar,0.0
+Senegal,2013,Solar,0.0
+Senegal,2014,Solar,0.0
+Senegal,2015,Solar,0.0
+Senegal,2016,Solar,0.01
+Senegal,2017,Solar,0.09
+Senegal,2018,Solar,0.25
+Senegal,2019,Solar,0.33
+Senegal,2020,Solar,0.38
+Senegal,2021,Solar,0.54
+Senegal,2022,Solar,0.59
+Senegal,2023,Solar,0.59
+Senegal,2024,Solar,0.68
+Sierra Leone,2000,Solar,0.0
+Sierra Leone,2001,Solar,0.0
+Sierra Leone,2002,Solar,0.0
+Sierra Leone,2003,Solar,0.0
+Sierra Leone,2004,Solar,0.0
+Sierra Leone,2005,Solar,0.0
+Sierra Leone,2006,Solar,0.0
+Sierra Leone,2007,Solar,0.0
+Sierra Leone,2008,Solar,0.0
+Sierra Leone,2009,Solar,0.0
+Sierra Leone,2010,Solar,0.0
+Sierra Leone,2011,Solar,0.0
+Sierra Leone,2012,Solar,0.0
+Sierra Leone,2013,Solar,0.0
+Sierra Leone,2014,Solar,0.0
+Sierra Leone,2015,Solar,0.0
+Sierra Leone,2016,Solar,0.0
+Sierra Leone,2017,Solar,0.01
+Sierra Leone,2018,Solar,0.01
+Sierra Leone,2019,Solar,0.01
+Sierra Leone,2020,Solar,0.01
+Sierra Leone,2021,Solar,0.01
+Sierra Leone,2022,Solar,0.01
+Sierra Leone,2023,Solar,0.02
+Sierra Leone,2024,Solar,0.02
+Togo,2000,Solar,0.0
+Togo,2001,Solar,0.0
+Togo,2002,Solar,0.0
+Togo,2003,Solar,0.0
+Togo,2004,Solar,0.0
+Togo,2005,Solar,0.0
+Togo,2006,Solar,0.0
+Togo,2007,Solar,0.0
+Togo,2008,Solar,0.0
+Togo,2009,Solar,0.0
+Togo,2010,Solar,0.0
+Togo,2011,Solar,0.0
+Togo,2012,Solar,0.0
+Togo,2013,Solar,0.0
+Togo,2014,Solar,0.0
+Togo,2015,Solar,0.0
+Togo,2016,Solar,0.0
+Togo,2017,Solar,0.0
+Togo,2018,Solar,0.01
+Togo,2019,Solar,0.01
+Togo,2020,Solar,0.01
+Togo,2021,Solar,0.07
+Togo,2022,Solar,0.1
+Togo,2023,Solar,0.11
+Togo,2024,Solar,0.13
+Benin,2000,Wind,0.0
+Benin,2001,Wind,0.0
+Benin,2002,Wind,0.0
+Benin,2003,Wind,0.0
+Benin,2004,Wind,0.0
+Benin,2005,Wind,0.0
+Benin,2006,Wind,0.0
+Benin,2007,Wind,0.0
+Benin,2008,Wind,0.0
+Benin,2009,Wind,0.0
+Benin,2010,Wind,0.0
+Benin,2011,Wind,0.0
+Benin,2012,Wind,0.0
+Benin,2013,Wind,0.0
+Benin,2014,Wind,0.0
+Benin,2015,Wind,0.0
+Benin,2016,Wind,0.0
+Benin,2017,Wind,0.0
+Benin,2018,Wind,0.0
+Benin,2019,Wind,0.0
+Benin,2020,Wind,0.0
+Benin,2021,Wind,0.0
+Benin,2022,Wind,0.0
+Benin,2023,Wind,0.0
+Benin,2024,Wind,0.0
+Burkina Faso,2000,Wind,0.0
+Burkina Faso,2001,Wind,0.0
+Burkina Faso,2002,Wind,0.0
+Burkina Faso,2003,Wind,0.0
+Burkina Faso,2004,Wind,0.0
+Burkina Faso,2005,Wind,0.0
+Burkina Faso,2006,Wind,0.0
+Burkina Faso,2007,Wind,0.0
+Burkina Faso,2008,Wind,0.0
+Burkina Faso,2009,Wind,0.0
+Burkina Faso,2010,Wind,0.0
+Burkina Faso,2011,Wind,0.0
+Burkina Faso,2012,Wind,0.0
+Burkina Faso,2013,Wind,0.0
+Burkina Faso,2014,Wind,0.0
+Burkina Faso,2015,Wind,0.0
+Burkina Faso,2016,Wind,0.0
+Burkina Faso,2017,Wind,0.0
+Burkina Faso,2018,Wind,0.0
+Burkina Faso,2019,Wind,0.0
+Burkina Faso,2020,Wind,0.0
+Burkina Faso,2021,Wind,0.0
+Burkina Faso,2022,Wind,0.0
+Burkina Faso,2023,Wind,0.0
+Burkina Faso,2024,Wind,0.0
+Cape Verde,2000,Wind,0.01
+Cape Verde,2001,Wind,0.01
+Cape Verde,2002,Wind,0.01
+Cape Verde,2003,Wind,0.0
+Cape Verde,2004,Wind,0.01
+Cape Verde,2005,Wind,0.01
+Cape Verde,2006,Wind,0.01
+Cape Verde,2007,Wind,0.01
+Cape Verde,2008,Wind,0.01
+Cape Verde,2009,Wind,0.01
+Cape Verde,2010,Wind,0.0
+Cape Verde,2011,Wind,0.02
+Cape Verde,2012,Wind,0.06
+Cape Verde,2013,Wind,0.08
+Cape Verde,2014,Wind,0.08
+Cape Verde,2015,Wind,0.08
+Cape Verde,2016,Wind,0.08
+Cape Verde,2017,Wind,0.07
+Cape Verde,2018,Wind,0.08
+Cape Verde,2019,Wind,0.07
+Cape Verde,2020,Wind,0.06
+Cape Verde,2021,Wind,0.07
+Cape Verde,2022,Wind,0.07
+Cape Verde,2023,Wind,0.07
+Cape Verde,2024,Wind,0.08
+Cote d'Ivoire,2000,Wind,0.0
+Cote d'Ivoire,2001,Wind,0.0
+Cote d'Ivoire,2002,Wind,0.0
+Cote d'Ivoire,2003,Wind,0.0
+Cote d'Ivoire,2004,Wind,0.0
+Cote d'Ivoire,2005,Wind,0.0
+Cote d'Ivoire,2006,Wind,0.0
+Cote d'Ivoire,2007,Wind,0.0
+Cote d'Ivoire,2008,Wind,0.0
+Cote d'Ivoire,2009,Wind,0.0
+Cote d'Ivoire,2010,Wind,0.0
+Cote d'Ivoire,2011,Wind,0.0
+Cote d'Ivoire,2012,Wind,0.0
+Cote d'Ivoire,2013,Wind,0.0
+Cote d'Ivoire,2014,Wind,0.0
+Cote d'Ivoire,2015,Wind,0.0
+Cote d'Ivoire,2016,Wind,0.0
+Cote d'Ivoire,2017,Wind,0.0
+Cote d'Ivoire,2018,Wind,0.0
+Cote d'Ivoire,2019,Wind,0.0
+Cote d'Ivoire,2020,Wind,0.0
+Cote d'Ivoire,2021,Wind,0.0
+Cote d'Ivoire,2022,Wind,0.0
+Cote d'Ivoire,2023,Wind,0.0
+Cote d'Ivoire,2024,Wind,0.0
+Gambia,2000,Wind,0.0
+Gambia,2001,Wind,0.0
+Gambia,2002,Wind,0.0
+Gambia,2003,Wind,0.0
+Gambia,2004,Wind,0.0
+Gambia,2005,Wind,0.0
+Gambia,2006,Wind,0.0
+Gambia,2007,Wind,0.0
+Gambia,2008,Wind,0.0
+Gambia,2009,Wind,0.0
+Gambia,2010,Wind,0.0
+Gambia,2011,Wind,0.0
+Gambia,2012,Wind,0.0
+Gambia,2013,Wind,0.0
+Gambia,2014,Wind,0.0
+Gambia,2015,Wind,0.0
+Gambia,2016,Wind,0.0
+Gambia,2017,Wind,0.0
+Gambia,2018,Wind,0.0
+Gambia,2019,Wind,0.0
+Gambia,2020,Wind,0.0
+Gambia,2021,Wind,0.0
+Gambia,2022,Wind,0.0
+Gambia,2023,Wind,0.0
+Gambia,2024,Wind,0.0
+Ghana,2000,Wind,0.0
+Ghana,2001,Wind,0.0
+Ghana,2002,Wind,0.0
+Ghana,2003,Wind,0.0
+Ghana,2004,Wind,0.0
+Ghana,2005,Wind,0.0
+Ghana,2006,Wind,0.0
+Ghana,2007,Wind,0.0
+Ghana,2008,Wind,0.0
+Ghana,2009,Wind,0.0
+Ghana,2010,Wind,0.0
+Ghana,2011,Wind,0.0
+Ghana,2012,Wind,0.0
+Ghana,2013,Wind,0.0
+Ghana,2014,Wind,0.0
+Ghana,2015,Wind,0.0
+Ghana,2016,Wind,0.0
+Ghana,2017,Wind,0.0
+Ghana,2018,Wind,0.0
+Ghana,2019,Wind,0.0
+Ghana,2020,Wind,0.0
+Ghana,2021,Wind,0.0
+Ghana,2022,Wind,0.0
+Ghana,2023,Wind,0.0
+Ghana,2024,Wind,0.0
+Guinea,2000,Wind,0.0
+Guinea,2001,Wind,0.0
+Guinea,2002,Wind,0.0
+Guinea,2003,Wind,0.0
+Guinea,2004,Wind,0.0
+Guinea,2005,Wind,0.0
+Guinea,2006,Wind,0.0
+Guinea,2007,Wind,0.0
+Guinea,2008,Wind,0.0
+Guinea,2009,Wind,0.0
+Guinea,2010,Wind,0.0
+Guinea,2011,Wind,0.0
+Guinea,2012,Wind,0.0
+Guinea,2013,Wind,0.0
+Guinea,2014,Wind,0.0
+Guinea,2015,Wind,0.0
+Guinea,2016,Wind,0.0
+Guinea,2017,Wind,0.0
+Guinea,2018,Wind,0.0
+Guinea,2019,Wind,0.0
+Guinea,2020,Wind,0.0
+Guinea,2021,Wind,0.0
+Guinea,2022,Wind,0.0
+Guinea,2023,Wind,0.0
+Guinea,2024,Wind,0.0
+Guinea-Bissau,2000,Wind,0.0
+Guinea-Bissau,2001,Wind,0.0
+Guinea-Bissau,2002,Wind,0.0
+Guinea-Bissau,2003,Wind,0.0
+Guinea-Bissau,2004,Wind,0.0
+Guinea-Bissau,2005,Wind,0.0
+Guinea-Bissau,2006,Wind,0.0
+Guinea-Bissau,2007,Wind,0.0
+Guinea-Bissau,2008,Wind,0.0
+Guinea-Bissau,2009,Wind,0.0
+Guinea-Bissau,2010,Wind,0.0
+Guinea-Bissau,2011,Wind,0.0
+Guinea-Bissau,2012,Wind,0.0
+Guinea-Bissau,2013,Wind,0.0
+Guinea-Bissau,2014,Wind,0.0
+Guinea-Bissau,2015,Wind,0.0
+Guinea-Bissau,2016,Wind,0.0
+Guinea-Bissau,2017,Wind,0.0
+Guinea-Bissau,2018,Wind,0.0
+Guinea-Bissau,2019,Wind,0.0
+Guinea-Bissau,2020,Wind,0.0
+Guinea-Bissau,2021,Wind,0.0
+Guinea-Bissau,2022,Wind,0.0
+Guinea-Bissau,2023,Wind,0.0
+Guinea-Bissau,2024,Wind,0.0
+Liberia,2000,Wind,0.0
+Liberia,2001,Wind,0.0
+Liberia,2002,Wind,0.0
+Liberia,2003,Wind,0.0
+Liberia,2004,Wind,0.0
+Liberia,2005,Wind,0.0
+Liberia,2006,Wind,0.0
+Liberia,2007,Wind,0.0
+Liberia,2008,Wind,0.0
+Liberia,2009,Wind,0.0
+Liberia,2010,Wind,0.0
+Liberia,2011,Wind,0.0
+Liberia,2012,Wind,0.0
+Liberia,2013,Wind,0.0
+Liberia,2014,Wind,0.0
+Liberia,2015,Wind,0.0
+Liberia,2016,Wind,0.0
+Liberia,2017,Wind,0.0
+Liberia,2018,Wind,0.0
+Liberia,2019,Wind,0.0
+Liberia,2020,Wind,0.0
+Liberia,2021,Wind,0.0
+Liberia,2022,Wind,0.0
+Liberia,2023,Wind,0.0
+Liberia,2024,Wind,0.0
+Mali,2000,Wind,0.0
+Mali,2001,Wind,0.0
+Mali,2002,Wind,0.0
+Mali,2003,Wind,0.0
+Mali,2004,Wind,0.0
+Mali,2005,Wind,0.0
+Mali,2006,Wind,0.0
+Mali,2007,Wind,0.0
+Mali,2008,Wind,0.0
+Mali,2009,Wind,0.0
+Mali,2010,Wind,0.0
+Mali,2011,Wind,0.0
+Mali,2012,Wind,0.0
+Mali,2013,Wind,0.0
+Mali,2014,Wind,0.0
+Mali,2015,Wind,0.0
+Mali,2016,Wind,0.0
+Mali,2017,Wind,0.0
+Mali,2018,Wind,0.0
+Mali,2019,Wind,0.0
+Mali,2020,Wind,0.0
+Mali,2021,Wind,0.0
+Mali,2022,Wind,0.0
+Mali,2023,Wind,0.0
+Mali,2024,Wind,0.0
+Niger,2000,Wind,0.0
+Niger,2001,Wind,0.0
+Niger,2002,Wind,0.0
+Niger,2003,Wind,0.0
+Niger,2004,Wind,0.0
+Niger,2005,Wind,0.0
+Niger,2006,Wind,0.0
+Niger,2007,Wind,0.0
+Niger,2008,Wind,0.0
+Niger,2009,Wind,0.0
+Niger,2010,Wind,0.0
+Niger,2011,Wind,0.0
+Niger,2012,Wind,0.0
+Niger,2013,Wind,0.0
+Niger,2014,Wind,0.0
+Niger,2015,Wind,0.0
+Niger,2016,Wind,0.0
+Niger,2017,Wind,0.0
+Niger,2018,Wind,0.0
+Niger,2019,Wind,0.0
+Niger,2020,Wind,0.0
+Niger,2021,Wind,0.0
+Niger,2022,Wind,0.0
+Niger,2023,Wind,0.0
+Niger,2024,Wind,0.0
+Nigeria,2000,Wind,0.0
+Nigeria,2001,Wind,0.0
+Nigeria,2002,Wind,0.0
+Nigeria,2003,Wind,0.0
+Nigeria,2004,Wind,0.0
+Nigeria,2005,Wind,0.0
+Nigeria,2006,Wind,0.0
+Nigeria,2007,Wind,0.0
+Nigeria,2008,Wind,0.0
+Nigeria,2009,Wind,0.0
+Nigeria,2010,Wind,0.0
+Nigeria,2011,Wind,0.0
+Nigeria,2012,Wind,0.0
+Nigeria,2013,Wind,0.0
+Nigeria,2014,Wind,0.0
+Nigeria,2015,Wind,0.0
+Nigeria,2016,Wind,0.0
+Nigeria,2017,Wind,0.0
+Nigeria,2018,Wind,0.0
+Nigeria,2019,Wind,0.0
+Nigeria,2020,Wind,0.0
+Nigeria,2021,Wind,0.0
+Nigeria,2022,Wind,0.0
+Nigeria,2023,Wind,0.0
+Nigeria,2024,Wind,0.0
+Nigeria,2025,Wind,0.0
+Senegal,2000,Wind,0.0
+Senegal,2001,Wind,0.0
+Senegal,2002,Wind,0.0
+Senegal,2003,Wind,0.0
+Senegal,2004,Wind,0.0
+Senegal,2005,Wind,0.0
+Senegal,2006,Wind,0.0
+Senegal,2007,Wind,0.0
+Senegal,2008,Wind,0.0
+Senegal,2009,Wind,0.0
+Senegal,2010,Wind,0.0
+Senegal,2011,Wind,0.0
+Senegal,2012,Wind,0.0
+Senegal,2013,Wind,0.0
+Senegal,2014,Wind,0.0
+Senegal,2015,Wind,0.0
+Senegal,2016,Wind,0.0
+Senegal,2017,Wind,0.0
+Senegal,2018,Wind,0.0
+Senegal,2019,Wind,0.02
+Senegal,2020,Wind,0.22
+Senegal,2021,Wind,0.4
+Senegal,2022,Wind,0.4
+Senegal,2023,Wind,0.38
+Senegal,2024,Wind,0.41
+Sierra Leone,2000,Wind,0.0
+Sierra Leone,2001,Wind,0.0
+Sierra Leone,2002,Wind,0.0
+Sierra Leone,2003,Wind,0.0
+Sierra Leone,2004,Wind,0.0
+Sierra Leone,2005,Wind,0.0
+Sierra Leone,2006,Wind,0.0
+Sierra Leone,2007,Wind,0.0
+Sierra Leone,2008,Wind,0.0
+Sierra Leone,2009,Wind,0.0
+Sierra Leone,2010,Wind,0.0
+Sierra Leone,2011,Wind,0.0
+Sierra Leone,2012,Wind,0.0
+Sierra Leone,2013,Wind,0.0
+Sierra Leone,2014,Wind,0.0
+Sierra Leone,2015,Wind,0.0
+Sierra Leone,2016,Wind,0.0
+Sierra Leone,2017,Wind,0.0
+Sierra Leone,2018,Wind,0.0
+Sierra Leone,2019,Wind,0.0
+Sierra Leone,2020,Wind,0.0
+Sierra Leone,2021,Wind,0.0
+Sierra Leone,2022,Wind,0.0
+Sierra Leone,2023,Wind,0.0
+Sierra Leone,2024,Wind,0.0
+Togo,2000,Wind,0.0
+Togo,2001,Wind,0.0
+Togo,2002,Wind,0.0
+Togo,2003,Wind,0.0
+Togo,2004,Wind,0.0
+Togo,2005,Wind,0.0
+Togo,2006,Wind,0.0
+Togo,2007,Wind,0.0
+Togo,2008,Wind,0.0
+Togo,2009,Wind,0.0
+Togo,2010,Wind,0.0
+Togo,2011,Wind,0.0
+Togo,2012,Wind,0.0
+Togo,2013,Wind,0.0
+Togo,2014,Wind,0.0
+Togo,2015,Wind,0.0
+Togo,2016,Wind,0.0
+Togo,2017,Wind,0.0
+Togo,2018,Wind,0.0
+Togo,2019,Wind,0.0
+Togo,2020,Wind,0.0
+Togo,2021,Wind,0.0
+Togo,2022,Wind,0.0
+Togo,2023,Wind,0.0
+Togo,2024,Wind,0.0
+Benin,2000,Bioenergy,0.0
+Benin,2001,Bioenergy,0.0
+Benin,2002,Bioenergy,0.0
+Benin,2003,Bioenergy,0.0
+Benin,2004,Bioenergy,0.0
+Benin,2005,Bioenergy,0.0
+Benin,2006,Bioenergy,0.0
+Benin,2007,Bioenergy,0.0
+Benin,2008,Bioenergy,0.0
+Benin,2009,Bioenergy,0.0
+Benin,2010,Bioenergy,0.0
+Benin,2011,Bioenergy,0.0
+Benin,2012,Bioenergy,0.0
+Benin,2013,Bioenergy,0.0
+Benin,2014,Bioenergy,0.0
+Benin,2015,Bioenergy,0.0
+Benin,2016,Bioenergy,0.0
+Benin,2017,Bioenergy,0.0
+Benin,2018,Bioenergy,0.0
+Benin,2019,Bioenergy,0.0
+Benin,2020,Bioenergy,0.0
+Benin,2021,Bioenergy,0.0
+Benin,2022,Bioenergy,0.0
+Benin,2023,Bioenergy,0.0
+Benin,2024,Bioenergy,0.0
+Burkina Faso,2000,Bioenergy,0.0
+Burkina Faso,2001,Bioenergy,0.0
+Burkina Faso,2002,Bioenergy,0.0
+Burkina Faso,2003,Bioenergy,0.0
+Burkina Faso,2004,Bioenergy,0.0
+Burkina Faso,2005,Bioenergy,0.0
+Burkina Faso,2006,Bioenergy,0.0
+Burkina Faso,2007,Bioenergy,0.0
+Burkina Faso,2008,Bioenergy,0.0
+Burkina Faso,2009,Bioenergy,0.0
+Burkina Faso,2010,Bioenergy,0.0
+Burkina Faso,2011,Bioenergy,0.0
+Burkina Faso,2012,Bioenergy,0.0
+Burkina Faso,2013,Bioenergy,0.0
+Burkina Faso,2014,Bioenergy,0.0
+Burkina Faso,2015,Bioenergy,0.0
+Burkina Faso,2016,Bioenergy,0.0
+Burkina Faso,2017,Bioenergy,0.0
+Burkina Faso,2018,Bioenergy,0.05
+Burkina Faso,2019,Bioenergy,0.06
+Burkina Faso,2020,Bioenergy,0.1
+Burkina Faso,2021,Bioenergy,0.09
+Burkina Faso,2022,Bioenergy,0.09
+Burkina Faso,2023,Bioenergy,0.09
+Burkina Faso,2024,Bioenergy,0.09
+Cape Verde,2000,Bioenergy,0.0
+Cape Verde,2001,Bioenergy,0.0
+Cape Verde,2002,Bioenergy,0.0
+Cape Verde,2003,Bioenergy,0.0
+Cape Verde,2004,Bioenergy,0.0
+Cape Verde,2005,Bioenergy,0.0
+Cape Verde,2006,Bioenergy,0.0
+Cape Verde,2007,Bioenergy,0.0
+Cape Verde,2008,Bioenergy,0.0
+Cape Verde,2009,Bioenergy,0.0
+Cape Verde,2010,Bioenergy,0.0
+Cape Verde,2011,Bioenergy,0.0
+Cape Verde,2012,Bioenergy,0.0
+Cape Verde,2013,Bioenergy,0.0
+Cape Verde,2014,Bioenergy,0.0
+Cape Verde,2015,Bioenergy,0.0
+Cape Verde,2016,Bioenergy,0.0
+Cape Verde,2017,Bioenergy,0.0
+Cape Verde,2018,Bioenergy,0.0
+Cape Verde,2019,Bioenergy,0.0
+Cape Verde,2020,Bioenergy,0.0
+Cape Verde,2021,Bioenergy,0.0
+Cape Verde,2022,Bioenergy,0.0
+Cape Verde,2023,Bioenergy,0.0
+Cape Verde,2024,Bioenergy,0.0
+Cote d'Ivoire,2000,Bioenergy,0.0
+Cote d'Ivoire,2001,Bioenergy,0.0
+Cote d'Ivoire,2002,Bioenergy,0.0
+Cote d'Ivoire,2003,Bioenergy,0.0
+Cote d'Ivoire,2004,Bioenergy,0.11
+Cote d'Ivoire,2005,Bioenergy,0.11
+Cote d'Ivoire,2006,Bioenergy,0.1
+Cote d'Ivoire,2007,Bioenergy,0.12
+Cote d'Ivoire,2008,Bioenergy,0.12
+Cote d'Ivoire,2009,Bioenergy,0.07
+Cote d'Ivoire,2010,Bioenergy,0.07
+Cote d'Ivoire,2011,Bioenergy,0.06
+Cote d'Ivoire,2012,Bioenergy,0.07
+Cote d'Ivoire,2013,Bioenergy,0.07
+Cote d'Ivoire,2014,Bioenergy,0.07
+Cote d'Ivoire,2015,Bioenergy,0.1
+Cote d'Ivoire,2016,Bioenergy,0.17
+Cote d'Ivoire,2017,Bioenergy,0.11
+Cote d'Ivoire,2018,Bioenergy,0.06
+Cote d'Ivoire,2019,Bioenergy,0.07
+Cote d'Ivoire,2020,Bioenergy,0.07
+Cote d'Ivoire,2021,Bioenergy,0.08
+Cote d'Ivoire,2022,Bioenergy,0.08
+Cote d'Ivoire,2023,Bioenergy,0.09
+Cote d'Ivoire,2024,Bioenergy,0.1
+Gambia,2000,Bioenergy,0.0
+Gambia,2001,Bioenergy,0.0
+Gambia,2002,Bioenergy,0.0
+Gambia,2003,Bioenergy,0.0
+Gambia,2004,Bioenergy,0.0
+Gambia,2005,Bioenergy,0.0
+Gambia,2006,Bioenergy,0.0
+Gambia,2007,Bioenergy,0.0
+Gambia,2008,Bioenergy,0.0
+Gambia,2009,Bioenergy,0.0
+Gambia,2010,Bioenergy,0.0
+Gambia,2011,Bioenergy,0.0
+Gambia,2012,Bioenergy,0.0
+Gambia,2013,Bioenergy,0.0
+Gambia,2014,Bioenergy,0.0
+Gambia,2015,Bioenergy,0.0
+Gambia,2016,Bioenergy,0.0
+Gambia,2017,Bioenergy,0.0
+Gambia,2018,Bioenergy,0.0
+Gambia,2019,Bioenergy,0.0
+Gambia,2020,Bioenergy,0.0
+Gambia,2021,Bioenergy,0.0
+Gambia,2022,Bioenergy,0.0
+Gambia,2023,Bioenergy,0.0
+Gambia,2024,Bioenergy,0.0
+Ghana,2000,Bioenergy,0.01
+Ghana,2001,Bioenergy,0.01
+Ghana,2002,Bioenergy,0.01
+Ghana,2003,Bioenergy,0.01
+Ghana,2004,Bioenergy,0.01
+Ghana,2005,Bioenergy,0.01
+Ghana,2006,Bioenergy,0.01
+Ghana,2007,Bioenergy,0.01
+Ghana,2008,Bioenergy,0.02
+Ghana,2009,Bioenergy,0.02
+Ghana,2010,Bioenergy,0.02
+Ghana,2011,Bioenergy,0.02
+Ghana,2012,Bioenergy,0.02
+Ghana,2013,Bioenergy,0.02
+Ghana,2014,Bioenergy,0.02
+Ghana,2015,Bioenergy,0.02
+Ghana,2016,Bioenergy,0.02
+Ghana,2017,Bioenergy,0.02
+Ghana,2018,Bioenergy,0.02
+Ghana,2019,Bioenergy,0.02
+Ghana,2020,Bioenergy,0.02
+Ghana,2021,Bioenergy,0.02
+Ghana,2022,Bioenergy,0.02
+Ghana,2023,Bioenergy,0.02
+Ghana,2024,Bioenergy,0.02
+Guinea,2000,Bioenergy,0.0
+Guinea,2001,Bioenergy,0.0
+Guinea,2002,Bioenergy,0.0
+Guinea,2003,Bioenergy,0.0
+Guinea,2004,Bioenergy,0.0
+Guinea,2005,Bioenergy,0.0
+Guinea,2006,Bioenergy,0.0
+Guinea,2007,Bioenergy,0.0
+Guinea,2008,Bioenergy,0.0
+Guinea,2009,Bioenergy,0.0
+Guinea,2010,Bioenergy,0.0
+Guinea,2011,Bioenergy,0.0
+Guinea,2012,Bioenergy,0.0
+Guinea,2013,Bioenergy,0.0
+Guinea,2014,Bioenergy,0.0
+Guinea,2015,Bioenergy,0.0
+Guinea,2016,Bioenergy,0.0
+Guinea,2017,Bioenergy,0.0
+Guinea,2018,Bioenergy,0.0
+Guinea,2019,Bioenergy,0.0
+Guinea,2020,Bioenergy,0.0
+Guinea,2021,Bioenergy,0.0
+Guinea,2022,Bioenergy,0.0
+Guinea,2023,Bioenergy,0.0
+Guinea,2024,Bioenergy,0.0
+Guinea-Bissau,2000,Bioenergy,0.0
+Guinea-Bissau,2001,Bioenergy,0.0
+Guinea-Bissau,2002,Bioenergy,0.0
+Guinea-Bissau,2003,Bioenergy,0.0
+Guinea-Bissau,2004,Bioenergy,0.0
+Guinea-Bissau,2005,Bioenergy,0.0
+Guinea-Bissau,2006,Bioenergy,0.0
+Guinea-Bissau,2007,Bioenergy,0.0
+Guinea-Bissau,2008,Bioenergy,0.0
+Guinea-Bissau,2009,Bioenergy,0.0
+Guinea-Bissau,2010,Bioenergy,0.0
+Guinea-Bissau,2011,Bioenergy,0.0
+Guinea-Bissau,2012,Bioenergy,0.0
+Guinea-Bissau,2013,Bioenergy,0.0
+Guinea-Bissau,2014,Bioenergy,0.0
+Guinea-Bissau,2015,Bioenergy,0.0
+Guinea-Bissau,2016,Bioenergy,0.0
+Guinea-Bissau,2017,Bioenergy,0.0
+Guinea-Bissau,2018,Bioenergy,0.0
+Guinea-Bissau,2019,Bioenergy,0.0
+Guinea-Bissau,2020,Bioenergy,0.0
+Guinea-Bissau,2021,Bioenergy,0.0
+Guinea-Bissau,2022,Bioenergy,0.0
+Guinea-Bissau,2023,Bioenergy,0.0
+Guinea-Bissau,2024,Bioenergy,0.0
+Liberia,2000,Bioenergy,0.0
+Liberia,2001,Bioenergy,0.0
+Liberia,2002,Bioenergy,0.0
+Liberia,2003,Bioenergy,0.0
+Liberia,2004,Bioenergy,0.0
+Liberia,2005,Bioenergy,0.0
+Liberia,2006,Bioenergy,0.0
+Liberia,2007,Bioenergy,0.0
+Liberia,2008,Bioenergy,0.0
+Liberia,2009,Bioenergy,0.0
+Liberia,2010,Bioenergy,0.0
+Liberia,2011,Bioenergy,0.0
+Liberia,2012,Bioenergy,0.0
+Liberia,2013,Bioenergy,0.0
+Liberia,2014,Bioenergy,0.0
+Liberia,2015,Bioenergy,0.0
+Liberia,2016,Bioenergy,0.0
+Liberia,2017,Bioenergy,0.0
+Liberia,2018,Bioenergy,0.0
+Liberia,2019,Bioenergy,0.0
+Liberia,2020,Bioenergy,0.0
+Liberia,2021,Bioenergy,0.0
+Liberia,2022,Bioenergy,0.0
+Liberia,2023,Bioenergy,0.0
+Liberia,2024,Bioenergy,0.0
+Mali,2000,Bioenergy,0.05
+Mali,2001,Bioenergy,0.05
+Mali,2002,Bioenergy,0.05
+Mali,2003,Bioenergy,0.05
+Mali,2004,Bioenergy,0.05
+Mali,2005,Bioenergy,0.05
+Mali,2006,Bioenergy,0.05
+Mali,2007,Bioenergy,0.05
+Mali,2008,Bioenergy,0.05
+Mali,2009,Bioenergy,0.05
+Mali,2010,Bioenergy,0.05
+Mali,2011,Bioenergy,0.05
+Mali,2012,Bioenergy,0.05
+Mali,2013,Bioenergy,0.05
+Mali,2014,Bioenergy,0.05
+Mali,2015,Bioenergy,0.06
+Mali,2016,Bioenergy,0.06
+Mali,2017,Bioenergy,0.06
+Mali,2018,Bioenergy,0.06
+Mali,2019,Bioenergy,0.06
+Mali,2020,Bioenergy,0.07
+Mali,2021,Bioenergy,0.07
+Mali,2022,Bioenergy,0.07
+Mali,2023,Bioenergy,0.07
+Mali,2024,Bioenergy,0.07
+Niger,2000,Bioenergy,0.0
+Niger,2001,Bioenergy,0.0
+Niger,2002,Bioenergy,0.0
+Niger,2003,Bioenergy,0.0
+Niger,2004,Bioenergy,0.0
+Niger,2005,Bioenergy,0.0
+Niger,2006,Bioenergy,0.0
+Niger,2007,Bioenergy,0.0
+Niger,2008,Bioenergy,0.0
+Niger,2009,Bioenergy,0.0
+Niger,2010,Bioenergy,0.0
+Niger,2011,Bioenergy,0.0
+Niger,2012,Bioenergy,0.0
+Niger,2013,Bioenergy,0.0
+Niger,2014,Bioenergy,0.0
+Niger,2015,Bioenergy,0.0
+Niger,2016,Bioenergy,0.0
+Niger,2017,Bioenergy,0.0
+Niger,2018,Bioenergy,0.0
+Niger,2019,Bioenergy,0.0
+Niger,2020,Bioenergy,0.0
+Niger,2021,Bioenergy,0.0
+Niger,2022,Bioenergy,0.0
+Niger,2023,Bioenergy,0.0
+Niger,2024,Bioenergy,0.0
+Nigeria,2000,Bioenergy,0.01
+Nigeria,2001,Bioenergy,0.01
+Nigeria,2002,Bioenergy,0.01
+Nigeria,2003,Bioenergy,0.01
+Nigeria,2004,Bioenergy,0.01
+Nigeria,2005,Bioenergy,0.01
+Nigeria,2006,Bioenergy,0.01
+Nigeria,2007,Bioenergy,0.01
+Nigeria,2008,Bioenergy,0.01
+Nigeria,2009,Bioenergy,0.01
+Nigeria,2010,Bioenergy,0.01
+Nigeria,2011,Bioenergy,0.01
+Nigeria,2012,Bioenergy,0.01
+Nigeria,2013,Bioenergy,0.02
+Nigeria,2014,Bioenergy,0.02
+Nigeria,2015,Bioenergy,0.02
+Nigeria,2016,Bioenergy,0.03
+Nigeria,2017,Bioenergy,0.02
+Nigeria,2018,Bioenergy,0.03
+Nigeria,2019,Bioenergy,0.03
+Nigeria,2020,Bioenergy,0.04
+Nigeria,2021,Bioenergy,0.06
+Nigeria,2022,Bioenergy,0.06
+Nigeria,2023,Bioenergy,0.06
+Nigeria,2024,Bioenergy,0.06
+Nigeria,2025,Bioenergy,0.06
+Senegal,2000,Bioenergy,0.05
+Senegal,2001,Bioenergy,0.06
+Senegal,2002,Bioenergy,0.07
+Senegal,2003,Bioenergy,0.05
+Senegal,2004,Bioenergy,0.04
+Senegal,2005,Bioenergy,0.05
+Senegal,2006,Bioenergy,0.05
+Senegal,2007,Bioenergy,0.04
+Senegal,2008,Bioenergy,0.04
+Senegal,2009,Bioenergy,0.05
+Senegal,2010,Bioenergy,0.07
+Senegal,2011,Bioenergy,0.08
+Senegal,2012,Bioenergy,0.05
+Senegal,2013,Bioenergy,0.06
+Senegal,2014,Bioenergy,0.07
+Senegal,2015,Bioenergy,0.07
+Senegal,2016,Bioenergy,0.06
+Senegal,2017,Bioenergy,0.08
+Senegal,2018,Bioenergy,0.09
+Senegal,2019,Bioenergy,0.12
+Senegal,2020,Bioenergy,0.11
+Senegal,2021,Bioenergy,0.1
+Senegal,2022,Bioenergy,0.11
+Senegal,2023,Bioenergy,0.11
+Senegal,2024,Bioenergy,0.11
+Sierra Leone,2000,Bioenergy,0.0
+Sierra Leone,2001,Bioenergy,0.0
+Sierra Leone,2002,Bioenergy,0.0
+Sierra Leone,2003,Bioenergy,0.0
+Sierra Leone,2004,Bioenergy,0.0
+Sierra Leone,2005,Bioenergy,0.0
+Sierra Leone,2006,Bioenergy,0.0
+Sierra Leone,2007,Bioenergy,0.0
+Sierra Leone,2008,Bioenergy,0.0
+Sierra Leone,2009,Bioenergy,0.0
+Sierra Leone,2010,Bioenergy,0.0
+Sierra Leone,2011,Bioenergy,0.0
+Sierra Leone,2012,Bioenergy,0.0
+Sierra Leone,2013,Bioenergy,0.0
+Sierra Leone,2014,Bioenergy,0.0
+Sierra Leone,2015,Bioenergy,0.0
+Sierra Leone,2016,Bioenergy,0.0
+Sierra Leone,2017,Bioenergy,0.0
+Sierra Leone,2018,Bioenergy,0.0
+Sierra Leone,2019,Bioenergy,0.0
+Sierra Leone,2020,Bioenergy,0.0
+Sierra Leone,2021,Bioenergy,0.0
+Sierra Leone,2022,Bioenergy,0.0
+Sierra Leone,2023,Bioenergy,0.0
+Sierra Leone,2024,Bioenergy,0.0
+Togo,2000,Bioenergy,0.0
+Togo,2001,Bioenergy,0.0
+Togo,2002,Bioenergy,0.0
+Togo,2003,Bioenergy,0.0
+Togo,2004,Bioenergy,0.0
+Togo,2005,Bioenergy,0.0
+Togo,2006,Bioenergy,0.0
+Togo,2007,Bioenergy,0.01
+Togo,2008,Bioenergy,0.0
+Togo,2009,Bioenergy,0.0
+Togo,2010,Bioenergy,0.0
+Togo,2011,Bioenergy,0.0
+Togo,2012,Bioenergy,0.0
+Togo,2013,Bioenergy,0.0
+Togo,2014,Bioenergy,0.0
+Togo,2015,Bioenergy,0.0
+Togo,2016,Bioenergy,0.0
+Togo,2017,Bioenergy,0.0
+Togo,2018,Bioenergy,0.0
+Togo,2019,Bioenergy,0.0
+Togo,2020,Bioenergy,0.0
+Togo,2021,Bioenergy,0.0
+Togo,2022,Bioenergy,0.0
+Togo,2023,Bioenergy,0.0
+Togo,2024,Bioenergy,0.0
+Benin,2000,Other renewables,0.0
+Benin,2001,Other renewables,0.0
+Benin,2002,Other renewables,0.0
+Benin,2003,Other renewables,0.0
+Benin,2004,Other renewables,0.0
+Benin,2005,Other renewables,0.0
+Benin,2006,Other renewables,0.0
+Benin,2007,Other renewables,0.0
+Benin,2008,Other renewables,0.0
+Benin,2009,Other renewables,0.0
+Benin,2010,Other renewables,0.0
+Benin,2011,Other renewables,0.0
+Benin,2012,Other renewables,0.0
+Benin,2013,Other renewables,0.0
+Benin,2014,Other renewables,0.0
+Benin,2015,Other renewables,0.0
+Benin,2016,Other renewables,0.0
+Benin,2017,Other renewables,0.0
+Benin,2018,Other renewables,0.0
+Benin,2019,Other renewables,0.0
+Benin,2020,Other renewables,0.0
+Benin,2021,Other renewables,0.0
+Benin,2022,Other renewables,0.0
+Benin,2023,Other renewables,0.0
+Benin,2024,Other renewables,0.0
+Burkina Faso,2000,Other renewables,0.0
+Burkina Faso,2001,Other renewables,0.0
+Burkina Faso,2002,Other renewables,0.0
+Burkina Faso,2003,Other renewables,0.0
+Burkina Faso,2004,Other renewables,0.0
+Burkina Faso,2005,Other renewables,0.0
+Burkina Faso,2006,Other renewables,0.0
+Burkina Faso,2007,Other renewables,0.0
+Burkina Faso,2008,Other renewables,0.0
+Burkina Faso,2009,Other renewables,0.0
+Burkina Faso,2010,Other renewables,0.0
+Burkina Faso,2011,Other renewables,0.0
+Burkina Faso,2012,Other renewables,0.0
+Burkina Faso,2013,Other renewables,0.0
+Burkina Faso,2014,Other renewables,0.0
+Burkina Faso,2015,Other renewables,0.0
+Burkina Faso,2016,Other renewables,0.0
+Burkina Faso,2017,Other renewables,0.0
+Burkina Faso,2018,Other renewables,0.0
+Burkina Faso,2019,Other renewables,0.0
+Burkina Faso,2020,Other renewables,0.0
+Burkina Faso,2021,Other renewables,0.0
+Burkina Faso,2022,Other renewables,0.0
+Burkina Faso,2023,Other renewables,0.0
+Burkina Faso,2024,Other renewables,0.0
+Cape Verde,2000,Other renewables,0.0
+Cape Verde,2001,Other renewables,0.0
+Cape Verde,2002,Other renewables,0.0
+Cape Verde,2003,Other renewables,0.0
+Cape Verde,2004,Other renewables,0.0
+Cape Verde,2005,Other renewables,0.0
+Cape Verde,2006,Other renewables,0.0
+Cape Verde,2007,Other renewables,0.0
+Cape Verde,2008,Other renewables,0.0
+Cape Verde,2009,Other renewables,0.0
+Cape Verde,2010,Other renewables,0.0
+Cape Verde,2011,Other renewables,0.0
+Cape Verde,2012,Other renewables,0.0
+Cape Verde,2013,Other renewables,0.0
+Cape Verde,2014,Other renewables,0.0
+Cape Verde,2015,Other renewables,0.0
+Cape Verde,2016,Other renewables,0.0
+Cape Verde,2017,Other renewables,0.0
+Cape Verde,2018,Other renewables,0.0
+Cape Verde,2019,Other renewables,0.0
+Cape Verde,2020,Other renewables,0.0
+Cape Verde,2021,Other renewables,0.0
+Cape Verde,2022,Other renewables,0.0
+Cape Verde,2023,Other renewables,0.0
+Cape Verde,2024,Other renewables,0.0
+Cote d'Ivoire,2000,Other renewables,0.0
+Cote d'Ivoire,2001,Other renewables,0.0
+Cote d'Ivoire,2002,Other renewables,0.0
+Cote d'Ivoire,2003,Other renewables,0.0
+Cote d'Ivoire,2004,Other renewables,0.0
+Cote d'Ivoire,2005,Other renewables,0.0
+Cote d'Ivoire,2006,Other renewables,0.0
+Cote d'Ivoire,2007,Other renewables,0.0
+Cote d'Ivoire,2008,Other renewables,0.0
+Cote d'Ivoire,2009,Other renewables,0.0
+Cote d'Ivoire,2010,Other renewables,0.0
+Cote d'Ivoire,2011,Other renewables,0.0
+Cote d'Ivoire,2012,Other renewables,0.0
+Cote d'Ivoire,2013,Other renewables,0.0
+Cote d'Ivoire,2014,Other renewables,0.0
+Cote d'Ivoire,2015,Other renewables,0.0
+Cote d'Ivoire,2016,Other renewables,0.0
+Cote d'Ivoire,2017,Other renewables,0.0
+Cote d'Ivoire,2018,Other renewables,0.0
+Cote d'Ivoire,2019,Other renewables,0.0
+Cote d'Ivoire,2020,Other renewables,0.0
+Cote d'Ivoire,2021,Other renewables,0.0
+Cote d'Ivoire,2022,Other renewables,0.0
+Cote d'Ivoire,2023,Other renewables,0.0
+Cote d'Ivoire,2024,Other renewables,0.0
+Gambia,2000,Other renewables,0.0
+Gambia,2001,Other renewables,0.0
+Gambia,2002,Other renewables,0.0
+Gambia,2003,Other renewables,0.0
+Gambia,2004,Other renewables,0.0
+Gambia,2005,Other renewables,0.0
+Gambia,2006,Other renewables,0.0
+Gambia,2007,Other renewables,0.0
+Gambia,2008,Other renewables,0.0
+Gambia,2009,Other renewables,0.0
+Gambia,2010,Other renewables,0.0
+Gambia,2011,Other renewables,0.0
+Gambia,2012,Other renewables,0.0
+Gambia,2013,Other renewables,0.0
+Gambia,2014,Other renewables,0.0
+Gambia,2015,Other renewables,0.0
+Gambia,2016,Other renewables,0.0
+Gambia,2017,Other renewables,0.0
+Gambia,2018,Other renewables,0.0
+Gambia,2019,Other renewables,0.0
+Gambia,2020,Other renewables,0.0
+Gambia,2021,Other renewables,0.0
+Gambia,2022,Other renewables,0.0
+Gambia,2023,Other renewables,0.0
+Gambia,2024,Other renewables,0.0
+Ghana,2000,Other renewables,0.0
+Ghana,2001,Other renewables,0.0
+Ghana,2002,Other renewables,0.0
+Ghana,2003,Other renewables,0.0
+Ghana,2004,Other renewables,0.0
+Ghana,2005,Other renewables,0.0
+Ghana,2006,Other renewables,0.0
+Ghana,2007,Other renewables,0.0
+Ghana,2008,Other renewables,0.0
+Ghana,2009,Other renewables,0.0
+Ghana,2010,Other renewables,0.0
+Ghana,2011,Other renewables,0.0
+Ghana,2012,Other renewables,0.0
+Ghana,2013,Other renewables,0.0
+Ghana,2014,Other renewables,0.0
+Ghana,2015,Other renewables,0.0
+Ghana,2016,Other renewables,0.0
+Ghana,2017,Other renewables,0.0
+Ghana,2018,Other renewables,0.0
+Ghana,2019,Other renewables,0.0
+Ghana,2020,Other renewables,0.0
+Ghana,2021,Other renewables,0.0
+Ghana,2022,Other renewables,0.0
+Ghana,2023,Other renewables,0.0
+Ghana,2024,Other renewables,0.0
+Guinea,2000,Other renewables,0.0
+Guinea,2001,Other renewables,0.0
+Guinea,2002,Other renewables,0.0
+Guinea,2003,Other renewables,0.0
+Guinea,2004,Other renewables,0.0
+Guinea,2005,Other renewables,0.0
+Guinea,2006,Other renewables,0.0
+Guinea,2007,Other renewables,0.0
+Guinea,2008,Other renewables,0.0
+Guinea,2009,Other renewables,0.0
+Guinea,2010,Other renewables,0.0
+Guinea,2011,Other renewables,0.0
+Guinea,2012,Other renewables,0.0
+Guinea,2013,Other renewables,0.0
+Guinea,2014,Other renewables,0.0
+Guinea,2015,Other renewables,0.0
+Guinea,2016,Other renewables,0.0
+Guinea,2017,Other renewables,0.0
+Guinea,2018,Other renewables,0.0
+Guinea,2019,Other renewables,0.0
+Guinea,2020,Other renewables,0.0
+Guinea,2021,Other renewables,0.0
+Guinea,2022,Other renewables,0.0
+Guinea,2023,Other renewables,0.0
+Guinea,2024,Other renewables,0.0
+Guinea-Bissau,2000,Other renewables,0.0
+Guinea-Bissau,2001,Other renewables,0.0
+Guinea-Bissau,2002,Other renewables,0.0
+Guinea-Bissau,2003,Other renewables,0.0
+Guinea-Bissau,2004,Other renewables,0.0
+Guinea-Bissau,2005,Other renewables,0.0
+Guinea-Bissau,2006,Other renewables,0.0
+Guinea-Bissau,2007,Other renewables,0.0
+Guinea-Bissau,2008,Other renewables,0.0
+Guinea-Bissau,2009,Other renewables,0.0
+Guinea-Bissau,2010,Other renewables,0.0
+Guinea-Bissau,2011,Other renewables,0.0
+Guinea-Bissau,2012,Other renewables,0.0
+Guinea-Bissau,2013,Other renewables,0.0
+Guinea-Bissau,2014,Other renewables,0.0
+Guinea-Bissau,2015,Other renewables,0.0
+Guinea-Bissau,2016,Other renewables,0.0
+Guinea-Bissau,2017,Other renewables,0.0
+Guinea-Bissau,2018,Other renewables,0.0
+Guinea-Bissau,2019,Other renewables,0.0
+Guinea-Bissau,2020,Other renewables,0.0
+Guinea-Bissau,2021,Other renewables,0.0
+Guinea-Bissau,2022,Other renewables,0.0
+Guinea-Bissau,2023,Other renewables,0.0
+Guinea-Bissau,2024,Other renewables,0.0
+Liberia,2000,Other renewables,0.0
+Liberia,2001,Other renewables,0.0
+Liberia,2002,Other renewables,0.0
+Liberia,2003,Other renewables,0.0
+Liberia,2004,Other renewables,0.0
+Liberia,2005,Other renewables,0.0
+Liberia,2006,Other renewables,0.0
+Liberia,2007,Other renewables,0.0
+Liberia,2008,Other renewables,0.0
+Liberia,2009,Other renewables,0.0
+Liberia,2010,Other renewables,0.0
+Liberia,2011,Other renewables,0.0
+Liberia,2012,Other renewables,0.0
+Liberia,2013,Other renewables,0.0
+Liberia,2014,Other renewables,0.0
+Liberia,2015,Other renewables,0.0
+Liberia,2016,Other renewables,0.0
+Liberia,2017,Other renewables,0.0
+Liberia,2018,Other renewables,0.0
+Liberia,2019,Other renewables,0.0
+Liberia,2020,Other renewables,0.0
+Liberia,2021,Other renewables,0.0
+Liberia,2022,Other renewables,0.0
+Liberia,2023,Other renewables,0.0
+Liberia,2024,Other renewables,0.0
+Mali,2000,Other renewables,0.0
+Mali,2001,Other renewables,0.0
+Mali,2002,Other renewables,0.0
+Mali,2003,Other renewables,0.0
+Mali,2004,Other renewables,0.0
+Mali,2005,Other renewables,0.0
+Mali,2006,Other renewables,0.0
+Mali,2007,Other renewables,0.0
+Mali,2008,Other renewables,0.0
+Mali,2009,Other renewables,0.0
+Mali,2010,Other renewables,0.0
+Mali,2011,Other renewables,0.0
+Mali,2012,Other renewables,0.0
+Mali,2013,Other renewables,0.0
+Mali,2014,Other renewables,0.0
+Mali,2015,Other renewables,0.0
+Mali,2016,Other renewables,0.0
+Mali,2017,Other renewables,0.0
+Mali,2018,Other renewables,0.0
+Mali,2019,Other renewables,0.0
+Mali,2020,Other renewables,0.0
+Mali,2021,Other renewables,0.0
+Mali,2022,Other renewables,0.0
+Mali,2023,Other renewables,0.0
+Mali,2024,Other renewables,0.0
+Niger,2000,Other renewables,0.0
+Niger,2001,Other renewables,0.0
+Niger,2002,Other renewables,0.0
+Niger,2003,Other renewables,0.0
+Niger,2004,Other renewables,0.0
+Niger,2005,Other renewables,0.0
+Niger,2006,Other renewables,0.0
+Niger,2007,Other renewables,0.0
+Niger,2008,Other renewables,0.0
+Niger,2009,Other renewables,0.0
+Niger,2010,Other renewables,0.0
+Niger,2011,Other renewables,0.0
+Niger,2012,Other renewables,0.0
+Niger,2013,Other renewables,0.0
+Niger,2014,Other renewables,0.0
+Niger,2015,Other renewables,0.0
+Niger,2016,Other renewables,0.0
+Niger,2017,Other renewables,0.0
+Niger,2018,Other renewables,0.0
+Niger,2019,Other renewables,0.0
+Niger,2020,Other renewables,0.0
+Niger,2021,Other renewables,0.0
+Niger,2022,Other renewables,0.0
+Niger,2023,Other renewables,0.0
+Niger,2024,Other renewables,0.0
+Nigeria,2000,Other renewables,0.0
+Nigeria,2001,Other renewables,0.0
+Nigeria,2002,Other renewables,0.0
+Nigeria,2003,Other renewables,0.0
+Nigeria,2004,Other renewables,0.0
+Nigeria,2005,Other renewables,0.0
+Nigeria,2006,Other renewables,0.0
+Nigeria,2007,Other renewables,0.0
+Nigeria,2008,Other renewables,0.0
+Nigeria,2009,Other renewables,0.0
+Nigeria,2010,Other renewables,0.0
+Nigeria,2011,Other renewables,0.0
+Nigeria,2012,Other renewables,0.0
+Nigeria,2013,Other renewables,0.0
+Nigeria,2014,Other renewables,0.0
+Nigeria,2015,Other renewables,0.0
+Nigeria,2016,Other renewables,0.0
+Nigeria,2017,Other renewables,0.0
+Nigeria,2018,Other renewables,0.0
+Nigeria,2019,Other renewables,0.0
+Nigeria,2020,Other renewables,0.0
+Nigeria,2021,Other renewables,0.0
+Nigeria,2022,Other renewables,0.0
+Nigeria,2023,Other renewables,0.0
+Nigeria,2024,Other renewables,0.0
+Nigeria,2025,Other renewables,0.0
+Senegal,2000,Other renewables,0.0
+Senegal,2001,Other renewables,0.0
+Senegal,2002,Other renewables,0.0
+Senegal,2003,Other renewables,0.0
+Senegal,2004,Other renewables,0.0
+Senegal,2005,Other renewables,0.0
+Senegal,2006,Other renewables,0.0
+Senegal,2007,Other renewables,0.0
+Senegal,2008,Other renewables,0.0
+Senegal,2009,Other renewables,0.0
+Senegal,2010,Other renewables,0.0
+Senegal,2011,Other renewables,0.0
+Senegal,2012,Other renewables,0.0
+Senegal,2013,Other renewables,0.0
+Senegal,2014,Other renewables,0.0
+Senegal,2015,Other renewables,0.0
+Senegal,2016,Other renewables,0.0
+Senegal,2017,Other renewables,0.0
+Senegal,2018,Other renewables,0.0
+Senegal,2019,Other renewables,0.0
+Senegal,2020,Other renewables,0.0
+Senegal,2021,Other renewables,0.0
+Senegal,2022,Other renewables,0.0
+Senegal,2023,Other renewables,0.0
+Senegal,2024,Other renewables,0.0
+Sierra Leone,2000,Other renewables,0.0
+Sierra Leone,2001,Other renewables,0.0
+Sierra Leone,2002,Other renewables,0.0
+Sierra Leone,2003,Other renewables,0.0
+Sierra Leone,2004,Other renewables,0.0
+Sierra Leone,2005,Other renewables,0.0
+Sierra Leone,2006,Other renewables,0.0
+Sierra Leone,2007,Other renewables,0.0
+Sierra Leone,2008,Other renewables,0.0
+Sierra Leone,2009,Other renewables,0.0
+Sierra Leone,2010,Other renewables,0.0
+Sierra Leone,2011,Other renewables,0.0
+Sierra Leone,2012,Other renewables,0.0
+Sierra Leone,2013,Other renewables,0.0
+Sierra Leone,2014,Other renewables,0.0
+Sierra Leone,2015,Other renewables,0.0
+Sierra Leone,2016,Other renewables,0.0
+Sierra Leone,2017,Other renewables,0.0
+Sierra Leone,2018,Other renewables,0.0
+Sierra Leone,2019,Other renewables,0.0
+Sierra Leone,2020,Other renewables,0.0
+Sierra Leone,2021,Other renewables,0.0
+Sierra Leone,2022,Other renewables,0.0
+Sierra Leone,2023,Other renewables,0.0
+Sierra Leone,2024,Other renewables,0.0
+Togo,2000,Other renewables,0.0
+Togo,2001,Other renewables,0.0
+Togo,2002,Other renewables,0.0
+Togo,2003,Other renewables,0.0
+Togo,2004,Other renewables,0.0
+Togo,2005,Other renewables,0.0
+Togo,2006,Other renewables,0.0
+Togo,2007,Other renewables,0.0
+Togo,2008,Other renewables,0.0
+Togo,2009,Other renewables,0.0
+Togo,2010,Other renewables,0.0
+Togo,2011,Other renewables,0.0
+Togo,2012,Other renewables,0.0
+Togo,2013,Other renewables,0.0
+Togo,2014,Other renewables,0.0
+Togo,2015,Other renewables,0.0
+Togo,2016,Other renewables,0.0
+Togo,2017,Other renewables,0.0
+Togo,2018,Other renewables,0.0
+Togo,2019,Other renewables,0.0
+Togo,2020,Other renewables,0.0
+Togo,2021,Other renewables,0.0
+Togo,2022,Other renewables,0.0
+Togo,2023,Other renewables,0.0
+Togo,2024,Other renewables,0.0
