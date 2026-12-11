@@ -42,15 +42,14 @@ emissions intensity from the fuel mix to see what assumptions sit behind it.
   neighbours'. Testing it would need the country inputs behind Jordaan et al.
   and plant-level data from Ghana's Energy Commission.
 
-### How the first version got this wrong
+### Method note: why generic factors don't work here
 
-The first version of the intensity check used IPCC median factors for every
-country and "found" that Ghana's reported emissions were far too high, with a
-gap that drifted over time. Checking against Ember's published methodology
-showed the error: Ember uses country-specific lifecycle gas factors and scales
-thermal factors down 6% for gross generation data. With those applied, the gap
-disappears and the implied factor is flat. The lesson, now built into the
-pipeline, is to reproduce a dataset's own method before calling it wrong.
+Applying the IPCC median gas factor (490) to every country does not reproduce
+Ember's figures: for Ghana it misses by about 145 gCO2e/kWh, and the gap
+drifts from year to year. The reported figures only reconcile with Ember's
+own method: a fixed lifecycle gas factor per country and a 6% downward
+adjustment to thermal factors for gross generation data. The pipeline follows
+that method, so its checks test the data rather than a mismatch in assumptions.
 
 ## Other views
 
